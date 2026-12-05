@@ -19,9 +19,9 @@
       }
       const text = (section.innerText || "").toLowerCase();
       const metricSignals = ["revenue roas", "organic inq.", "ai bot resol.", "blended roas", "qualified leads", "acquisition cpa", "total profitable spend"];
-      const metricCount = (text.match(/(?:\\$\\s?\\d[\\d,.]*|\\b\\d+(?:\\.\\d+)?\\s?(?:%|x|ms|seconds?|hours?|days?|leads|calls|clients|customers|meetings|projects)\\b)/gi) || []).length;
+      const metricCount = (text.match(/(?:\$\s?\d[\d,.]*|\b\d+(?:\.\d+)?\s?(?:%|x|ms|seconds?|hours?|days?|leads|calls|clients|customers|meetings|projects)\b)/gi) || []).length;
       const dashboardCopy = /dashboard|performance matrix|performance metrics|live metrics|client cohort|case stud(?:y|ies)|verified performance/i.test(text);
-      if (metricSignals.filter(signal => text.includes(signal)).length >= 3 || dashboardCopy || (/(?:\\broas\\b|\\bcpa\\b|\\bkpi\\b|\\bmetrics\\b)/i.test(text) && metricCount >= 2)) section.remove();
+      if (metricSignals.filter(signal => text.includes(signal)).length >= 3 || dashboardCopy || (/(?:\broas\b|\bcpa\b|\bkpi\b|\bmetrics\b)/i.test(text) && metricCount >= 2)) section.remove();
     });
     const liveEngine = [...document.querySelectorAll("body *")].find(node =>
       node.children.length === 0 && (node.textContent || "").trim().toLowerCase() === "zyntara live engine"
