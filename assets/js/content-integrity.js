@@ -22,10 +22,20 @@
       const metricSignals = ["revenue roas", "organic inq.", "ai bot resol.", "blended roas", "qualified leads", "acquisition cpa", "total profitable spend"];
       const metricPattern = /(?:\$\s?\d[\d,.]*|[<>+]?\s?\d+(?:\.\d+)?\s?(?:%|x|ms|seconds?|hours?|days?|\/7|leads|calls|clients|customers|meetings|projects|clicks|rank|s)\b)/gi;
       const metricCount = (text.match(metricPattern) || []).length;
-      const dashboardCopy = /dashboard|performance matrix|performance metrics|live metrics|client cohort|case stud(?:y|ies)|verified performance|search console|telemetry/i.test(text);
-      if (metricSignals.filter(signal => text.includes(signal)).length >= 3 || dashboardCopy || (/(?:\broas\b|\bcpa\b|\bcpl\b|\bkpi\b|\bmetrics\b|trust badges|proof badges|trust metrics)/i.test(markup) && metricCount >= 2)) {
+      const dashboardCopy = /case stud(?:y|ies)|verified performance/i.test(text);
+      if (metricSignals.filter(signal => text.includes(signal)).length >= 3 || dashboardCopy) {
         section.remove();
         return;
+      }
+      // Remove interface mockups that present invented live telemetry.
+      const mockup = [...section.querySelectorAll("div")].find(block =>
+        /zyntara performance matrix|google search console|zyntara_os \/\/ core graph|live growth performance/i.test(block.innerText || "")
+      );
+      if (mockup) {
+        let panel = mockup;
+        while (panel.parentElement && panel.parentElement !== section &&
+               !/rounded-(?:2xl|3xl)/.test(panel.className || "")) panel = panel.parentElement;
+        panel.remove();
       }
       // Remove standalone proof-stat grids from otherwise useful hero sections.
       [...section.querySelectorAll("div")].reverse().forEach(block => {
