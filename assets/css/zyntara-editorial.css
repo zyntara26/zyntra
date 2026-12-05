@@ -6,7 +6,7 @@ footer{background:#eef1f5!important;border-color:var(--zy-line)!important;box-sh
 nav{background:transparent!important;border-color:transparent!important}
 h1,h2,h3,h4,h5,h6,[class*=font-headline],[class*=font-display]{color:var(--zy-ink)!important;font-family:Inter,"Plus Jakarta Sans",Arial,sans-serif!important;letter-spacing:-.035em!important}
 p,li,label,small,[class*=text-on-surface]{color:var(--zy-muted)}
-a{text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--zy-blue)!important}
+[class*=bg-clip-text]{background:none!important;color:var(--zy-blue)!important;-webkit-text-fill-color:var(--zy-blue)!important}\na{text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:var(--zy-blue)!important}
 [class*=bg-gradient]{background-image:none!important;background-color:#edf1f6!important}
 [class*=shadow-]{box-shadow:none!important}[class*=backdrop-blur]{backdrop-filter:none!important}
 [class*=rounded-full]{border-radius:4px!important}[class*=rounded-3xl],[class*=rounded-2xl],[class*=rounded-xl]{border-radius:8px!important}
