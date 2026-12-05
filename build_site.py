@@ -975,6 +975,7 @@ for item in os.listdir(BASE_DIR):
 print("All pages successfully built and synced to public/!")
 
 
+
 # Apply the reviewed editorial layer after every build so regenerated pages retain
 # the same restrained visual system, standalone favicon, and content-integrity rules.
 EDITORIAL_CSS = 'assets/css/zyntara-editorial.css'
@@ -1000,19 +1001,19 @@ for output_root in (BASE_DIR, PUBLIC_DIR):
             if '<link rel="icon"' in line else line
             for line in html_lines
         ]
-        html = '\\n'.join(html_lines) + '\\n'
+        html = '\n'.join(html_lines) + '\n'
 
         if EDITORIAL_CSS not in html:
-            html = html.replace('</head>', f'  <link rel="stylesheet" href="{EDITORIAL_CSS}">\\n</head>')
+            html = html.replace('</head>', f'  <link rel="stylesheet" href="{EDITORIAL_CSS}">\n</head>')
         if CONTENT_INTEGRITY_JS not in html:
-            html = html.replace('</body>', f'  <script src="{CONTENT_INTEGRITY_JS}" defer></script>\\n</body>')
+            html = html.replace('</body>', f'  <script src="{CONTENT_INTEGRITY_JS}" defer></script>\n</body>')
 
         # Strip decorative icon glyphs and embedded media; this site is text/image-led.
-        html = re.sub(r'<link[^>]+Material\\+Symbols[^>]*>\\s*', '', html, flags=re.I)
-        html = re.sub(r'<span\\b(?=[^>]*class=["\\'][^"\\']*material-symbols-outlined[^"\\']*["\\'])[^>]*>[\\s\\S]*?</span>', '', html, flags=re.I)
-        html = re.sub(r'<iframe\\b(?=[^>]*(?:youtube|youtu\\.be|vimeo))[^>]*>[\\s\\S]*?</iframe>', '', html, flags=re.I)
-        html = re.sub(r'<(video|object|embed)\\b[^>]*>[\\s\\S]*?</\\1>', '', html, flags=re.I)
-        html = re.sub(r'<video\\b[^>]*?/?>', '', html, flags=re.I)
+        html = re.sub(r'<link[^>]+Material\+Symbols[^>]*>\s*', '', html, flags=re.I)
+        html = re.sub(r'<span\b(?=[^>]*class=["\'][^"\']*material-symbols-outlined[^"\']*["\'])[^>]*>[\s\S]*?</span>', '', html, flags=re.I)
+        html = re.sub(r'<iframe\b(?=[^>]*(?:youtube|youtu\.be|vimeo))[^>]*>[\s\S]*?</iframe>', '', html, flags=re.I)
+        html = re.sub(r'<(video|object|embed)\b[^>]*>[\s\S]*?</\1>', '', html, flags=re.I)
+        html = re.sub(r'<video\b[^>]*?/?>', '', html, flags=re.I)
 
         # Remove the fake client-side success handler; no form should claim delivery without a backend.
         marker = html.find('Interactive Form Submissions')
