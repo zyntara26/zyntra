@@ -226,8 +226,8 @@ def render_header(current_page_id):
   <div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4">
     <!-- Brand Logo -->
     <a href="index.html" class="flex items-center gap-3 shrink-0 group">
-      <img alt="Zyntara Logo" class="h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCq9AlNczhf-jQxlMKyyd0OYbMoZBh_Df4x_UkceZ5NzeRu4Mc9Sni9_-9mOA-lT76uaFOXSkvKlVCnmq4sITcWZ22fOdyEMSj_liQSbLVQPHrsNzjN5csM08rgThw1jljuaFQpZp9HHlFjB4DREMTGKAM239ZJUMJr1yhXI6Vp4393YzT6yNg2JHm6lTyh2pAaMhVrLmn809jmxhs-uSCZLGI93kBnG2z-S_kAu3m1GQ">
-      <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold group-hover:text-secondary transition-colors hidden sm:inline-block">Zyntara</span>
+      
+      <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold group-hover:text-secondary transition-colors inline-block">Zyntara</span>
     </a>
 
     <!-- Desktop Nav Items -->
@@ -357,7 +357,7 @@ def render_footer():
       <!-- Col 1: Brand Info -->
       <div class="space-y-4">
         <div class="flex items-center gap-3">
-          <img alt="Zyntara Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCq9AlNczhf-jQxlMKyyd0OYbMoZBh_Df4x_UkceZ5NzeRu4Mc9Sni9_-9mOA-lT76uaFOXSkvKlVCnmq4sITcWZ22fOdyEMSj_liQSbLVQPHrsNzjN5csM08rgThw1jljuaFQpZp9HHlFjB4DREMTGKAM239ZJUMJr1yhXI6Vp4393YzT6yNg2JHm6lTyh2pAaMhVrLmn809jmxhs-uSCZLGI93kBnG2z-S_kAu3m1GQ">
+          
           <span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Zyntara</span>
         </div>
         <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
@@ -1024,6 +1024,7 @@ for output_root in (BASE_DIR, PUBLIC_DIR):
                 html = html[:script_start] + html[script_end + len('</script>'):]
 
         html = html.replace('<html class="dark scroll-smooth"', '<html class="light"')
+        html = html.replace('✦ ', '').replace('⚡ ', '')
         with open(page_path, 'w', encoding='utf-8') as page_file:
             page_file.write(html)
 
