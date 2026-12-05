@@ -28,7 +28,7 @@
         return;
       }
       // Remove interface mockups that present invented live telemetry.
-      const mockup = [...section.querySelectorAll("div")].find(block =>
+      const mockup = [...section.querySelectorAll("div")].reverse().find(block =>
         /zyntara performance matrix|google search console|zyntara_os \/\/ core graph|live growth performance/i.test(block.innerText || "")
       );
       if (mockup) {
