@@ -973,3 +973,57 @@ for item in os.listdir(BASE_DIR):
             shutil.copy2(src_p, dst_p)
 
 print("All pages successfully built and synced to public/!")
+
+
+# Apply the reviewed editorial layer after every build so regenerated pages retain
+# the same restrained visual system, standalone favicon, and content-integrity rules.
+EDITORIAL_CSS = 'assets/css/zyntara-editorial.css'
+CONTENT_INTEGRITY_JS = 'assets/js/content-integrity.js'
+FAVICON_FILE = os.path.join(BASE_DIR, 'favicon.svg')
+if os.path.exists(FAVICON_FILE):
+    shutil.copy2(FAVICON_FILE, os.path.join(PUBLIC_DIR, 'favicon.svg'))
+
+for output_root in (BASE_DIR, PUBLIC_DIR):
+    if not os.path.isdir(output_root):
+        continue
+    for page_name in os.listdir(output_root):
+        if not page_name.endswith('.html'):
+            continue
+        page_path = os.path.join(output_root, page_name)
+        with open(page_path, 'r', encoding='utf-8') as page_file:
+            html = page_file.read()
+
+        # Replace the generated inline favicon line without parsing SVG data URLs.
+        html_lines = html.splitlines()
+        html_lines = [
+            '  <link rel="icon" type="image/svg+xml" href="favicon.svg">'
+            if '<link rel="icon"' in line else line
+            for line in html_lines
+        ]
+        html = '\\n'.join(html_lines) + '\\n'
+
+        if EDITORIAL_CSS not in html:
+            html = html.replace('</head>', f'  <link rel="stylesheet" href="{EDITORIAL_CSS}">\\n</head>')
+        if CONTENT_INTEGRITY_JS not in html:
+            html = html.replace('</body>', f'  <script src="{CONTENT_INTEGRITY_JS}" defer></script>\\n</body>')
+
+        # Strip decorative icon glyphs and embedded media; this site is text/image-led.
+        html = re.sub(r'<link[^>]+Material\\+Symbols[^>]*>\\s*', '', html, flags=re.I)
+        html = re.sub(r'<span\\b(?=[^>]*class=["\\'][^"\\']*material-symbols-outlined[^"\\']*["\\'])[^>]*>[\\s\\S]*?</span>', '', html, flags=re.I)
+        html = re.sub(r'<iframe\\b(?=[^>]*(?:youtube|youtu\\.be|vimeo))[^>]*>[\\s\\S]*?</iframe>', '', html, flags=re.I)
+        html = re.sub(r'<(video|object|embed)\\b[^>]*>[\\s\\S]*?</\\1>', '', html, flags=re.I)
+        html = re.sub(r'<video\\b[^>]*?/?>', '', html, flags=re.I)
+
+        # Remove the fake client-side success handler; no form should claim delivery without a backend.
+        marker = html.find('Interactive Form Submissions')
+        if marker >= 0:
+            script_start = html.rfind('<script', 0, marker)
+            script_end = html.find('</script>', marker)
+            if script_start >= 0 and script_end >= 0:
+                html = html[:script_start] + html[script_end + len('</script>'):]
+
+        html = html.replace('<html class="dark scroll-smooth"', '<html class="light"')
+        with open(page_path, 'w', encoding='utf-8') as page_file:
+            page_file.write(html)
+
+print("Editorial design layer, favicon and content-integrity rules applied.")
