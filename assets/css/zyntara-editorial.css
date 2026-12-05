@@ -23,7 +23,7 @@ a[class*=bg-gradient]:hover,a[class*=bg-primary]:hover,button[class*=bg-gradient
 html{cursor:auto!important}
 img,svg{filter:none!important}
 iframe,video,object,embed{display:none!important}
-.material-symbols-outlined{display:none!important}
+.material-symbols-outlined{display:none!important}\ndiv.w-8.h-8:empty,div.w-9.h-9:empty,div.w-10.h-10:empty,span.w-10.h-10:empty{display:none!important}
 :focus-visible{outline:2px solid var(--zy-blue)!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 /* Suppress fabricated proof sections until real, attributable evidence is provided. */
