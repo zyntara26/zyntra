@@ -27,4 +27,3 @@ iframe,video,object,embed{display:none!important}
 :focus-visible{outline:2px solid var(--zy-blue)!important;outline-offset:3px!important}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 /* Suppress fabricated proof sections until real, attributable evidence is provided. */
-section:has(h2):is(:has(h2:contains("What Growth Leaders Say"))){}
