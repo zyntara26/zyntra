@@ -1,113 +1,71 @@
-# Zyntara — AI-Powered Digital Growth & Autonomous Automation Agency
+# Zyntara
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Theme: Cosmic Kinetic Glass](https://img.shields.io/badge/Design_System-Cosmic_Kinetic_Glass-8b5cf6.svg)](docs/DESIGN.md)
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/zyntara26/zyntra)
+Zyntara provides website and application development, digital marketing, SEO, GEO, AEO, paid advertising, and practical AI automation services.
 
-Zyntara is an enterprise-grade digital growth agency website engineered for high conversion rates, autonomous AI agent pipelines, algorithmic search visibility (SEO, GEO, and AEO), and performance marketing.
+## Website
 
----
+This repository contains a multi-page static website.
 
-## 🌟 Live Preview & Pages
+| Page | File |
+| --- | --- |
+| Home | `index.html` |
+| About | `about.html` |
+| Services | `services.html` |
+| AI solutions | `ai-solutions.html` |
+| Website development | `web-development.html` |
+| Application development | `app-development.html` |
+| Digital marketing | `digital-marketing.html` |
+| SEO | `seo-services.html` |
+| GEO | `geo-services.html` |
+| AEO | `aeo-services.html` |
+| Meta Ads | `meta-ads.html` |
+| Google Ads | `google-ads.html` |
+| Insights | `blog.html` |
+| Contact | `contact.html` |
+| Privacy Policy | `privacy.html` |
+| Terms and Conditions | `terms.html` |
+| Not found | `404.html` |
 
-This website is a complete multi-page architecture with deep interlinking, interactive forms, responsive navigation drawer, and modern dark-mode aesthetic:
+## Design principles
 
-| Page | File | Description |
-| :--- | :--- | :--- |
-| **Home / Landing Page** | [`index.html`](index.html) | Main conversion engine, interactive metrics HUD, micro AI agent simulator, 8-card bento services grid, growth audit form, client testimonials, and FAQ accordion. |
-| **About Us** | [`about.html`](about.html) | Agency origin, engineering ethos, multidisciplinary leadership, and core operating principles. |
-| **Services Directory Hub** | [`services.html`](services.html) | Full services directory, four-phase methodical process, asymmetric editorial grid, and growth metrics. |
-| **Complete AI Solutions** | [`ai-solutions.html`](ai-solutions.html) | Autonomous 24/7 AI chatbots, conversational voice agents, lead qualification pipelines, and CRM automated integrations. |
-| **Website Development** | [`web-development.html`](web-development.html) | Conversion-focused websites, blazing speed benchmarks, modern tech stacks, and CRO principles. |
-| **Application Development** | [`app-development.html`](app-development.html) | Cloud software, custom internal portals, SaaS web apps, and enterprise mobile software architectures. |
-| **Digital Marketing** | [`digital-marketing.html`](digital-marketing.html) | Multi-channel algorithmic growth funnels, audience segmentation, creative testing, and compounding CAC reduction. |
-| **Organic SEO Visibility** | [`seo-services.html`](seo-services.html) | High-intent search ranking, programmatic content structuring, Core Web Vitals optimization, and backlink authority. |
-| **Generative Engine Optimization (GEO)** | [`geo-services.html`](geo-services.html) | AI search engine optimization (ChatGPT, Perplexity, Claude, Gemini) ensuring your brand is cited and recommended. |
-| **Answer Engine Optimization (AEO)** | [`aeo-services.html`](aeo-services.html) | Voice search queries, Google AI Overviews, and zero-click featured answer boxes optimization. |
-| **Meta Ads (Facebook & IG)** | [`meta-ads.html`](meta-ads.html) | High-ROAS Facebook and Instagram acquisition campaigns, creative fatigue management, and full-funnel retargeting. |
-| **Google Ads Management** | [`google-ads.html`](google-ads.html) | High-intent Search, Performance Max, and YouTube campaigns engineered for maximum return on ad spend. |
-| **Insights & Blog** | [`blog.html`](blog.html) | Deep-dive tactical articles, engineering benchmarks, and growth playbooks. |
-| **Contact & Growth Audit** | [`contact.html`](contact.html) | Direct protocol call booking, growth audit inquiry form, interactive validation, and office contacts. |
-| **Privacy Framework** | [`privacy.html`](privacy.html) | Enterprise data governance, encryption standards, and proprietary client model isolation. |
-| **Terms of Scale** | [`terms.html`](terms.html) | Transparent enterprise service terms, milestones, and intellectual property agreements. |
+The current design direction is editorial and restrained:
 
----
+- Light neutral surfaces, dark readable typography, and a limited blue accent.
+- Clear hierarchy, deliberate whitespace, and square-cornered controls.
+- No purple gradients, pill-shaped UI, decorative icon glyphs, cursor effects, or excessive scroll animation.
+- No fabricated reviews, testimonials, case studies, customer logos, ratings, or performance metrics.
+- No embedded video players.
+- No simulated form-success messages. A form must not claim that a message was delivered unless a real backend confirms it.
 
-## 🎨 Design System: Cosmic Kinetic Glass
+Shared presentation rules live in `assets/css/zyntara-editorial.css`. Content-integrity rules live in `assets/js/content-integrity.js`. The standalone favicon is `favicon.svg`. The build script applies these assets to generated pages.
 
-Engineered with the **Cosmic Kinetic Glass** design language:
-- **Palette**: Deep cosmic surfaces (`#0f131e`, `#171b27`, `#1b1f2b`), vibrant electric cyan accents (`#5de6ff`), and royal violet glows (`#6d28d9`, `#d3bbff`).
-- **Typography**: Space Grotesk for display heroes and technical labels; Plus Jakarta Sans for body prose.
-- **Glassmorphism**: Backdrop blur filters (`backdrop-blur-xl`, `backdrop-blur-2xl`) layered over atmospheric radiant glows.
-- **Micro-Interactions**: Ambient glowing badges, interactive FAQ accordions, mobile drawer navigation, live inquiry transmission simulators.
+## Technology
 
----
+- Semantic HTML
+- Tailwind CSS via CDN
+- Vanilla JavaScript
+- Python static-site builder
 
-## 🛠️ Tech Stack
+## Build
 
-- **HTML5 & Modern Semantic Web Standards**
-- **Tailwind CSS (JIT via CDN Engine)** with custom extended tokens
-- **Google Fonts**: Space Grotesk & Plus Jakarta Sans
-- **Google Material Symbols Outlined**
-- **Vanilla JavaScript**: Lightweight, zero-dependency interactivity for menus, dropdowns, accordions, and asynchronous form state transitions.
+Run:
 
----
-
-## 🚀 Deployment Options
-
-### Render (Static Site - Free & Automatic)
-1. Push your code to your GitHub repo ([`https://github.com/zyntara26/zyntra.git`](https://github.com/zyntara26/zyntra.git)).
-2. Log into [Render Dashboard](https://dashboard.render.com).
-3. Click **New +** > **Static Site**.
-4. Select `zyntara26/zyntra` repository.
-5. Configuration (pre-filled via `render.yaml`):
-   - **Name:** `zyntara`
-   - **Branch:** `main`
-   - **Build Command:** *(leave blank)*
-   - **Publish Directory:** `public`
-6. Click **Create Static Site**. Render will deploy your site on a free `*.onrender.com` domain with automatic SSL and global CDN!
-
-### GitHub Pages
-1. In your GitHub repository, navigate to **Settings > Pages**.
-2. Under **Build and deployment > Branch**, select `main` branch and `/ (root)` folder.
-3. Click **Save**. Within 1–2 minutes, your website will be live at `https://<username>.github.io/<repo>/`.
-
-### Vercel / Netlify / Cloudflare Pages
-- Connect your GitHub repository to Vercel, Netlify, or Cloudflare Pages.
-- Framework Preset: **Other** / **Static Site**.
-- Build Command: *(leave empty)*
-- Output Directory: *(leave empty or `.`)`
-
----
-
-## 📂 Repository Structure
-
-```
-zyntara/
-├── index.html               # Main Landing Page
-├── about.html               # About Us
-├── services.html            # Services Hub
-├── ai-solutions.html        # AI Solutions & Autonomous Agents
-├── web-development.html     # High-Converting Web Development
-├── app-development.html     # Application & Cloud Software
-├── digital-marketing.html   # Algorithmic Digital Marketing
-├── seo-services.html        # Organic Search Engine Optimization
-├── geo-services.html        # Generative Engine Optimization
-├── aeo-services.html        # Answer Engine Optimization
-├── meta-ads.html            # Meta Ads Management
-├── google-ads.html          # Google Ads Management
-├── blog.html                # Insights & Case Studies
-├── contact.html             # Contact & Audit Booking
-├── privacy.html             # Privacy Policy
-├── terms.html               # Terms of Scale
-├── 404.html                 # Custom 404 Page
-├── build_site.py            # Site Builder & Synchronizer
-├── assets/
-│   ├── css/custom.css       # Custom Glass & Glow Accents
-│   └── screenshots/         # High-Resolution Page Previews
-└── README.md                # Project Documentation
+```bash
+python3 build_site.py
 ```
 
----
+The builder writes the HTML pages and synchronizes the static output to `public/`.
 
-© 2026 Zyntara AI Systems. All rights reserved.
+## Launch gate
+
+The site must not be published until all of the following are verified:
+
+- A custom domain is connected and HTTPS is working.
+- The favicon is visible in browser tabs and social previews.
+- Any platform or builder “made with AI” label is removed.
+- Privacy Policy and Terms and Conditions have been reviewed against the actual business, data flows, vendors, and applicable law.
+- Contact forms are connected to a real destination and tested end to end.
+- Every page is checked on mobile and desktop, all links and assets resolve, and there are no console or accessibility errors.
+- No fabricated customer proof or unsupported claims remain.
+
+A successful static build is not approval to launch.
