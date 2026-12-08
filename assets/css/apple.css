@@ -100,3 +100,6 @@ body main section:not(.zy-band) [class*="text-indigo-400"]{color:var(--zy-blue)!
 body main section:not(.zy-band) [class*="text-slate-400"],
 body main section:not(.zy-band) [class*="text-slate-300"]{color:var(--zy-muted)!important}
 body main section:not(.zy-band) [class*="border-slate-"]{border-color:var(--zy-line)!important}
+
+/* Keep the wordmark visible where the original responsive header hid its text label. */
+body header a[href="index.html"] span[class*="hidden"]{display:inline-block!important}

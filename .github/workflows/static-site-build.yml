@@ -1,0 +1,34 @@
+name: Static site build
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check build script syntax
+        run: python -m py_compile prepare_site.py
+      - name: Build static site
+        run: python prepare_site.py
+      - name: Verify published pages and assets
+        run: |
+          test -f public/index.html
+          test -f public/services.html
+          test -f public/work.html
+          test -f public/video-editing.html
+          test -f public/video-promotion.html
+          test -f public/assets/css/apple.css
+          test -f public/assets/js/apple.js
+          test -f public/assets/images/hero-sculpture.svg
+          grep -q "zy-hero" public/index.html
+          grep -q "Video Editing" public/index.html
