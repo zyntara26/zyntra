@@ -20,15 +20,26 @@ jobs:
         run: python -m py_compile prepare_site.py
       - name: Build static site
         run: python prepare_site.py
-      - name: Verify published pages and assets
+      - name: Verify all Google Stitch pages and assets
         run: |
           test -f public/index.html
           test -f public/services.html
           test -f public/work.html
           test -f public/video-editing.html
           test -f public/video-promotion.html
+          test -f public/about.html
+          test -f public/contact.html
+          test -f public/privacy.html
+          test -f public/terms.html
           test -f public/assets/css/apple.css
           test -f public/assets/js/apple.js
-          test -f public/assets/images/hero-sculpture.svg
-          grep -q "zy-hero" public/index.html
-          grep -q "Video Editing" public/index.html
+          test -f public/assets/images/zyntra-logo.webp
+          grep -q "Build beyond the ordinary" public/index.html
+          grep -q "Technology, creativity, and growth" public/services.html
+          grep -q "Built with ideas" public/work.html
+          grep -q "Turn moments into meaningful stories" public/video-editing.html
+          grep -q "Create content. Expand its reach." public/video-promotion.html
+          grep -q "Built for a world moving forward" public/about.html
+          grep -q "Tell us what you're looking to build" public/contact.html
+          grep -q "mailto:zyntara11@gmail.com" public/contact.html
+          ! grep -Rq "#FAF7F2" public

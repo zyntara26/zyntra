@@ -80,3 +80,37 @@ if ASSETS.exists():
     shutil.copytree(ASSETS, PUBLIC / "assets", dirs_exist_ok=True)
 
 print(f"Prepared {len(list(PUBLIC.glob('*.html')))} HTML pages in {PUBLIC}")
+
+
+# Publish the seven exact Google Stitch export pages after preparing legacy routes.
+# Compressed artifacts keep this repository lightweight; Render publishes the
+# decompressed HTML, while the original export remains reproducible in Git.
+import gzip
+
+STITCH_PAGES = ROOT / "stitch_pages"
+STITCH_PAGE_MAP = {
+    "index.html.gz": "index.html",
+    "services.html.gz": "services.html",
+    "work.html.gz": "work.html",
+    "video-editing.html.gz": "video-editing.html",
+    "video-promotion.html.gz": "video-promotion.html",
+    "about.html.gz": "about.html",
+}
+
+for archive_name, page_name in STITCH_PAGE_MAP.items():
+    archive_path = STITCH_PAGES / archive_name
+    if not archive_path.is_file():
+        raise FileNotFoundError(f"Missing Stitch export page: {archive_path}")
+    page_html = gzip.decompress(archive_path.read_bytes()).decode("utf-8")
+    (PUBLIC / page_name).write_text(page_html, encoding="utf-8")
+
+print("Applied Google Stitch warm-earthy redesign to 7 Zyntra pages")
+
+# The contact bundle is stored as binary parts to avoid an oversized API upload;
+# reassemble the original byte stream before decompression.
+contact_archive = b"".join(
+    (STITCH_PAGES / f"contact.gz.part{index:02d}").read_bytes()
+    for index in range(3)
+)
+contact_html = gzip.decompress(contact_archive).decode("utf-8")
+(PUBLIC / "contact.html").write_text(contact_html, encoding="utf-8")
