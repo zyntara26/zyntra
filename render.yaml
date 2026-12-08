@@ -2,7 +2,7 @@ services:
   - type: web
     name: zyntara
     runtime: static
-    buildCommand: ""
+    buildCommand: "python prepare_site.py"
     staticPublishPath: public
     pullRequestPreviewsEnabled: true
     headers:
