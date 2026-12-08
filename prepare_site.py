@@ -95,7 +95,6 @@ STITCH_PAGE_MAP = {
     "video-editing.html.gz": "video-editing.html",
     "video-promotion.html.gz": "video-promotion.html",
     "about.html.gz": "about.html",
-    "contact.html.gz": "contact.html",
 }
 
 for archive_name, page_name in STITCH_PAGE_MAP.items():
@@ -106,3 +105,12 @@ for archive_name, page_name in STITCH_PAGE_MAP.items():
     (PUBLIC / page_name).write_text(page_html, encoding="utf-8")
 
 print("Applied Google Stitch warm-earthy redesign to 7 Zyntra pages")
+
+# The contact bundle is stored as binary parts to avoid an oversized API upload;
+# reassemble the original byte stream before decompression.
+contact_archive = b"".join(
+    (STITCH_PAGES / f"contact.gz.part{index:02d}").read_bytes()
+    for index in range(3)
+)
+contact_html = gzip.decompress(contact_archive).decode("utf-8")
+(PUBLIC / "contact.html").write_text(contact_html, encoding="utf-8")
