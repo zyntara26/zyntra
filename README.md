@@ -1,82 +1,41 @@
-# Zyntara — Digital Growth, AI & Creative Media
+# Zyntra Website
 
-Zyntara brings digital experiences, growth strategy, AI automation and creative media together.
+Responsive, multi-page static website generated from `build_site.py` and `site_data.py`.
 
-## Website pages
+## Pages
 
-| Page | Purpose |
-| --- | --- |
-| [Home](index.html) | Brand introduction and service overview |
-| [Services](services.html) | Service directory |
-| [Work](work.html) | Capability and portfolio preview |
-| [Video Editing](video-editing.html) | YouTube, short-form, cinematic and brand editing |
-| [Video Promotion](video-promotion.html) | Video distribution and campaign strategy |
-| [About](about.html) | Company information |
-| [Contact](contact.html) | Project enquiries |
-| [AI Solutions](ai-solutions.html) | Chatbots, voice agents and automation |
-| [Website Development](web-development.html) | Website and web experience services |
-| [Application Development](app-development.html) | Application development |
-| [Digital Marketing](digital-marketing.html) | Digital growth services |
-| [SEO](seo-services.html) | Search optimization |
-| [GEO](geo-services.html) | Generative engine optimization |
-| [AEO](aeo-services.html) | Answer engine optimization |
-| [Meta Ads](meta-ads.html) | Meta advertising |
-| [Google Ads](google-ads.html) | Google advertising |
-| [Blog](blog.html) | Insights |
-| [Privacy](privacy.html) | Privacy information |
-| [Terms](terms.html) | Terms |
-| [404](404.html) | Not found page |
+- Home: `index.html`
+- Services directory: `services.html`
+- Website development: `web-development.html`
+- Application development: `app-development.html`
+- Social media marketing: `digital-marketing.html` (existing URL retained)
+- SEO, GEO, and AEO: `seo-services.html`, `geo-services.html`, `aeo-services.html`
+- Meta and Google Ads: `meta-ads.html`, `google-ads.html`
+- AI automation and AI chatbots/voice agents: `ai-solutions.html`, `ai-chatbots-voice.html`
+- About, partnerships, insights, and contact: `about.html`, `clients.html`, `insights.html`, `contact.html`
+- Privacy, terms, and 404: `privacy.html`, `terms.html`, `404.html`
 
-## Technology
-
-- Static multi-page HTML
-- Tailwind CSS CDN for existing page utility classes
-- Vanilla JavaScript
-- Shared Apple-inspired visual layer in `assets/css/apple.css`
-- Progressive enhancement and reduced-motion support in `assets/js/apple.js`
-- Original SVG brand and section graphics under `assets/images/`
-
-## Render deployment
-
-This repository is configured as a Render Static Site through `render.yaml`.
-
-- **Runtime:** Static
-- **Build command:** `python3 prepare_site.py`
-- **Publish directory:** `public`
-- **Auto deploy:** Commit to the service's linked branch
-
-The build script copies the root HTML pages and assets into `public/`, applies the shared visual layer to the generated copies, and leaves the root source HTML files unchanged.
-
-### Render service settings
-
-If the existing Render service is not managed by this Blueprint, open its Dashboard → **Settings** and ensure:
-
-- **Branch:** `main` (or the branch you intentionally use for production)
-- **Build Command:** `python3 prepare_site.py`
-- **Publish Directory:** `public`
-- **Auto-Deploy:** On Commit
-
-After changing these settings, trigger **Manual Deploy → Deploy latest commit** once.
-
-## Local build check
-
-Requires Python 3. Run:
+All pages and assets are generated to both the project root and `public/`:
 
 ```bash
-python3 -m py_compile prepare_site.py
-python3 prepare_site.py
+python3 build_site.py
 ```
 
-The generated static site will be in `public/`.
+## Search metadata
 
-## Forms
+Each page has a unique title and description. The generator emits Organization structured data on every page and Service structured data on service pages. It writes a crawl-permitting `robots.txt`; when an HTTPS custom origin is configured in `CUSTOM_DOMAIN`, it also adds canonical and Open Graph URLs, adds the site URL and logo to Organization data, and generates an absolute-URL `sitemap.xml` plus a sitemap directive in `robots.txt`.
 
-The legacy enquiry forms do not currently have a configured server-side submission endpoint. The site deliberately does not show a successful submission state for those forms. Connect a real form endpoint before accepting enquiries online; meanwhile, use the published direct contact options.
+Set `CUSTOM_DOMAIN` to the HTTPS origin only, for example `https://example.com`. Do this after the custom domain is connected and HTTPS is confirmed. The generator rejects non-HTTPS or path-bearing values.
 
-## Deployment workflow
+## Launch checklist
 
-1. Make changes on a feature branch.
-2. Open and review a pull request against `main`.
-3. Wait for the static build check to pass.
-4. Merge only after reviewing the preview.
-5. Render deploys the linked production branch when auto-deploy is enabled.
+- [x] Zyntra favicon files are installed and referenced by generated pages.
+- [x] Privacy Policy and Terms and Conditions pages exist.
+- [x] No customer testimonials or performance metrics are used.
+- [x] Internal links and local asset references were checked; responsive layouts were reviewed at desktop, tablet, and mobile widths.
+- [ ] Connect and verify the custom domain and HTTPS.
+- [ ] Configure `CUSTOM_DOMAIN`, regenerate, then verify canonical URLs, `robots.txt`, and `sitemap.xml` on the deployed domain.
+- [ ] Review the Privacy Policy and Terms and Conditions for the actual business, jurisdiction, and services.
+- [ ] Connect inquiry forms to a working backend. The current forms open a draft in the visitor's email client; they do not submit to a server.
+- [ ] Verify the deployed favicon, indexing access, and Search Console ownership after domain setup.
+- [ ] Complete a final deployed-page, device, accessibility, and browser-console review before launch.

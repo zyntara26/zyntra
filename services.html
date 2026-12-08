@@ -1,1192 +1,497 @@
 <!DOCTYPE html>
-<html class="dark scroll-smooth" lang="en">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Services & Growth Solutions Hub — Zyntara AI Systems</title>
-  <meta name="description" content="Explore our full suite of enterprise digital growth services: web and mobile engineering, SEO, GEO, AEO, paid acquisition, and custom autonomous AI pipelines.">
-  
-  <!-- Open Graph / Facebook -->
+  <title>Web, Search &amp; Social Media Services | Zyntra</title>
+  <meta name="description" content="Explore Zyntra services for website development, applications, SEO, social media marketing, paid advertising, and workflow automation.">
+  <meta name="robots" content="noindex,follow">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Services & Growth Solutions Hub — Zyntara AI Systems">
-  <meta property="og:description" content="Explore our full suite of enterprise digital growth services: web and mobile engineering, SEO, GEO, AEO, paid acquisition, and custom autonomous AI pipelines.">
-  
-  <!-- Twitter -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Services & Growth Solutions Hub — Zyntara AI Systems">
-  <meta name="twitter:description" content="Explore our full suite of enterprise digital growth services: web and mobile engineering, SEO, GEO, AEO, paid acquisition, and custom autonomous AI pipelines.">
-
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%236d28d9'/><stop offset='50%' stop-color='%235de6ff'/><stop offset='100%' stop-color='%23d3bbff'/></linearGradient></defs><rect width='100' height='100' rx='24' fill='%230f131e'/><path d='M25 30 L75 30 L38 70 L75 70' stroke='url(%23g)' stroke-width='10' stroke-linecap='round' stroke-linejoin='round' fill='none'/><circle cx='70' cy='30' r='5' fill='%235de6ff'/><circle cx='30' cy='70' r='5' fill='%236d28d9'/></svg>">
-
+  <meta property="og:site_name" content="Zyntra">
+  <meta property="og:title" content="Web, Search &amp; Social Media Services | Zyntra">
+  <meta property="og:description" content="Explore Zyntra services for website development, applications, SEO, social media marketing, paid advertising, and workflow automation.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Web, Search &amp; Social Media Services | Zyntra">
+  <meta name="twitter:description" content="Explore Zyntra services for website development, applications, SEO, social media marketing, paid advertising, and workflow automation.">
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Organization", "name": "Zyntra", "email": "zyntara11@gmail.com"}]</script>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="240x240" href="assets/images/logo-icon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
-
-  <style>
-    @layer base {
-      html, body {
-        margin: 0;
-        padding: 0;
-      }
-      body {
-        overscroll-behavior: none;
-      }
-      main > :first-child {
-        margin-top: 0 !important;
-      }
-      main > :last-child {
-        margin-bottom: 0 !important;
-      }
-    }
-    /* Custom sleek scrollbar */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #0f131e;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #262a36;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #353946;
-    }
-  </style>
-
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-tailwind.config = {
-  darkMode: "class",
-  theme: {
-    extend: {
-      colors: {
-        "surface": "#0f131e",
-        "surface-dim": "#0f131e",
-        "surface-bright": "#353946",
-        "surface-container-lowest": "#0a0e19",
-        "surface-container-low": "#171b27",
-        "surface-container": "#1b1f2b",
-        "surface-container-high": "#262a36",
-        "surface-container-highest": "#303441",
-        "surface-variant": "#303441",
-        "surface-tint": "#d3bbff",
-        "on-surface": "#dfe2f2",
-        "on-surface-variant": "#ccc3d7",
-        "inverse-surface": "#dfe2f2",
-        "inverse-on-surface": "#2c303c",
-        "outline": "#958da1",
-        "outline-variant": "#4a4455",
-        "primary": "#d3bbff",
-        "on-primary": "#3f008d",
-        "primary-container": "#6d28d9",
-        "on-primary-container": "#dac5ff",
-        "inverse-primary": "#7331df",
-        "primary-fixed": "#ebddff",
-        "primary-fixed-dim": "#d3bbff",
-        "on-primary-fixed": "#250059",
-        "on-primary-fixed-variant": "#5b00c5",
-        "secondary": "#5de6ff",
-        "on-secondary": "#00363e",
-        "secondary-container": "#00cbe6",
-        "on-secondary-container": "#00515d",
-        "secondary-fixed": "#a2eeff",
-        "secondary-fixed-dim": "#2fd9f4",
-        "on-secondary-fixed": "#001f25",
-        "on-secondary-fixed-variant": "#004e5a",
-        "tertiary": "#ffb95f",
-        "on-tertiary": "#472a00",
-        "tertiary-container": "#7d4e00",
-        "on-tertiary-container": "#ffc47d",
-        "tertiary-fixed": "#ffddb8",
-        "tertiary-fixed-dim": "#ffb95f",
-        "on-tertiary-fixed": "#2a1700",
-        "on-tertiary-fixed-variant": "#653e00",
-        "error": "#ffb4ab",
-        "on-error": "#690005",
-        "error-container": "#93000a",
-        "on-error-container": "#ffdad6",
-        "background": "#0f131e",
-        "on-background": "#dfe2f2"
-      },
-      borderRadius: {
-        "DEFAULT": "1rem",
-        "lg": "2rem",
-        "xl": "3rem",
-        "full": "9999px"
-      },
-      fontFamily: {
-        "display-hero": ["Space Grotesk", "sans-serif"],
-        "display-hero-mobile": ["Space Grotesk", "sans-serif"],
-        "headline-xl": ["Space Grotesk", "sans-serif"],
-        "headline-xl-mobile": ["Space Grotesk", "sans-serif"],
-        "headline-lg": ["Space Grotesk", "sans-serif"],
-        "headline-md": ["Space Grotesk", "sans-serif"],
-        "headline-sm": ["Space Grotesk", "sans-serif"],
-        "label-mono": ["Space Grotesk", "monospace"],
-        "label-lg": ["Plus Jakarta Sans", "sans-serif"],
-        "label-md": ["Plus Jakarta Sans", "sans-serif"],
-        "body-lg": ["Plus Jakarta Sans", "sans-serif"],
-        "body-md": ["Plus Jakarta Sans", "sans-serif"],
-        "body-sm": ["Plus Jakarta Sans", "sans-serif"]
-      }
-    }
-  }
-};
-</script>
-</head>
-<body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container min-h-screen flex flex-col">
-  <header class="fixed top-0 left-0 right-0 z-50 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/20 shadow-[0_1px_8px_rgba(0,0,0,0.4)]">
-  <div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4">
-    <!-- Brand Logo -->
-    <a href="index.html" class="flex items-center gap-3 shrink-0 group">
-      <img alt="Zyntara Logo" class="h-8 w-auto object-contain transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida/ALJJyrCq9AlNczhf-jQxlMKyyd0OYbMoZBh_Df4x_UkceZ5NzeRu4Mc9Sni9_-9mOA-lT76uaFOXSkvKlVCnmq4sITcWZ22fOdyEMSj_liQSbLVQPHrsNzjN5csM08rgThw1jljuaFQpZp9HHlFjB4DREMTGKAM239ZJUMJr1yhXI6Vp4393YzT6yNg2JHm6lTyh2pAaMhVrLmn809jmxhs-uSCZLGI93kBnG2z-S_kAu3m1GQ">
-      <span class="font-headline-sm text-headline-sm text-on-surface tracking-tight font-bold group-hover:text-secondary transition-colors hidden sm:inline-block">Zyntara</span>
-    </a>
-
-    <!-- Desktop Nav Items -->
-    <nav class="hidden xl:flex items-center gap-1 bg-surface-container-low/70 px-3 py-1.5 rounded-full border border-outline-variant/30">
-      <a class="text-on-surface-variant hover:text-on-surface px-3 py-1.5 transition-colors font-label-lg text-label-lg" href="index.html">Home</a>
-      
-      <!-- Services Dropdown -->
-      <div class="relative group">
-        <a href="services.html" class="text-secondary bg-surface-container font-bold px-3 py-1.5 rounded-full font-label-lg text-label-lg inline-flex items-center gap-1 focus:outline-none cursor-pointer">
-          <span>Services</span>
-          <span class="material-symbols-outlined text-[16px] transition-transform duration-200 group-hover:rotate-180">expand_more</span>
-        </a>
-        <div class="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[560px] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-          <div class="bg-surface-container-lowest/95 backdrop-blur-2xl border border-outline-variant/40 rounded-2xl p-4 shadow-[0_12px_40px_rgba(0,0,0,0.7)] grid grid-cols-2 gap-2">
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="ai-solutions.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">smart_toy</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Complete AI Solutions</span><span class="font-label-mono text-[10px] text-on-surface-variant">24/7 AI Chatbots & Voice Agents</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="web-development.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">devices</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Website Development</span><span class="font-label-mono text-[10px] text-on-surface-variant">High-conversion portals</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="app-development.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">code</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Application Development</span><span class="font-label-mono text-[10px] text-on-surface-variant">Custom web & mobile apps</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="digital-marketing.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">campaign</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Digital Marketing</span><span class="font-label-mono text-[10px] text-on-surface-variant">Multi-channel growth funnels</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="seo-services.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">trending_up</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">SEO Visibility</span><span class="font-label-mono text-[10px] text-on-surface-variant">Organic search dominance</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="geo-services.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">neurology</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">GEO Services</span><span class="font-label-mono text-[10px] text-on-surface-variant">Generative Engine Optimization</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="aeo-services.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">record_voice_over</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">AEO Services</span><span class="font-label-mono text-[10px] text-on-surface-variant">Answer Engine & voice search</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="meta-ads.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">ad_units</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Meta Ads</span><span class="font-label-mono text-[10px] text-on-surface-variant">High-ROAS Facebook & IG</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item" href="google-ads.html">
-              <div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary group-hover/item:bg-primary-container/20"><span class="material-symbols-outlined text-[18px]">ads_click</span></div>
-              <div><span class="block font-label-md text-label-md text-on-surface group-hover/item:text-secondary transition-colors font-semibold">Google Ads</span><span class="font-label-mono text-[10px] text-on-surface-variant">High-intent Search & PMax</span></div>
-            </a>
-            <a class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-surface-container transition-colors group/item border border-secondary/20 bg-secondary/5" href="services.html">
-              <div class="w-8 h-8 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary"><span class="material-symbols-outlined text-[18px]">hub</span></div>
-              <div><span class="block font-label-md text-label-md text-secondary font-bold">Services Overview Hub</span><span class="font-label-mono text-[10px] text-on-surface-variant">All 9 pillars & matrix</span></div>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <a class="text-on-surface-variant hover:text-on-surface px-3 py-1.5 transition-colors font-label-lg text-label-lg" href="ai-solutions.html">AI Solutions</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-3 py-1.5 transition-colors font-label-lg text-label-lg" href="about.html">About Us</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-3 py-1.5 transition-colors font-label-lg text-label-lg" href="blog.html">Blog</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-3 py-1.5 transition-colors font-label-lg text-label-lg" href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Header Actions -->
-    <div class="flex items-center gap-3">
-      <a class="hidden md:inline-flex items-center justify-center font-label-lg text-label-lg px-4 py-2.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface border border-outline-variant/30 transition-all hover:border-secondary/40" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." target="_blank" rel="noopener noreferrer">
-        <span class="material-symbols-outlined text-[17px] mr-1.5 text-secondary">chat</span>
-        WhatsApp Us
-      </a>
-      <a class="hidden sm:inline-flex items-center justify-center font-label-lg text-label-lg px-5 py-2.5 rounded-full bg-gradient-to-r from-primary-container via-purple-600 to-secondary text-surface-container-lowest font-bold shadow-[0_0_24px_-4px_rgba(93,230,255,0.4)] hover:shadow-[0_0_30px_rgba(93,230,255,0.65)] hover:opacity-95 transition-all" href="contact.html#book-call">
-        <span class="material-symbols-outlined text-[17px] mr-1.5">calendar_today</span>
-        Book Free Strategy Call
-      </a>
-      <button aria-label="Toggle Navigation Menu" class="xl:hidden p-2 rounded-full bg-surface-container text-on-surface hover:bg-surface-container-high border border-outline-variant/40 flex items-center justify-center cursor-pointer transition-colors" id="mobile-menu-toggle">
-        <span class="material-symbols-outlined" id="mobile-menu-icon">menu</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- Mobile Nav Drawer -->
-  <div class="hidden xl:hidden bg-surface-container-lowest/98 backdrop-blur-2xl border-b border-outline-variant/30 px-6 py-6 space-y-4 max-h-[85vh] overflow-y-auto" id="mobile-nav-drawer">
-    <nav class="flex flex-col space-y-1">
-      <a class="text-on-surface-variant hover:text-on-surface px-4 py-3 rounded-lg transition-colors" href="index.html">Home</a>
-      
-      <div class="px-4 py-2 rounded-lg bg-surface-container-low/50">
-        <div class="flex items-center justify-between cursor-pointer py-1" id="mobile-services-toggle">
-          <span class="font-label-md text-label-md text-secondary uppercase font-bold tracking-wider">Services</span>
-          <span class="material-symbols-outlined text-[18px] text-secondary transition-transform duration-200" id="mobile-services-arrow">expand_more</span>
-        </div>
-        <div class="hidden pt-2 pl-3 border-l border-outline-variant/40 space-y-2 mt-1" id="mobile-services-list">
-          <a class="block font-body-sm text-body-sm text-secondary font-semibold" href="services.html">✦ All Services Overview Hub</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="ai-solutions.html">Complete AI Solutions</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="web-development.html">Website Development</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="app-development.html">Application Development</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="digital-marketing.html">Digital Marketing</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="seo-services.html">SEO (Search Engine Optimization)</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="geo-services.html">GEO (Generative Engine Optimization)</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="aeo-services.html">AEO (Answer Engine Optimization)</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="meta-ads.html">Meta Ads (Facebook & Instagram)</a>
-          <a class="block font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface" href="google-ads.html">Google Ads (Search & PMax)</a>
-        </div>
-      </div>
-
-      <a class="text-on-surface-variant hover:text-on-surface px-4 py-3 rounded-lg transition-colors" href="ai-solutions.html">AI Solutions</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-4 py-3 rounded-lg transition-colors" href="about.html">About Us</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-4 py-3 rounded-lg transition-colors" href="blog.html">Blog & Insights</a>
-      <a class="text-on-surface-variant hover:text-on-surface px-4 py-3 rounded-lg transition-colors" href="contact.html">Contact Us</a>
-    </nav>
-    <div class="pt-4 flex flex-col gap-2.5 sm:hidden border-t border-outline-variant/30">
-      <a class="w-full text-center font-label-lg text-label-lg px-4 py-3 rounded-full bg-surface-container text-on-surface border border-outline-variant/40 flex items-center justify-center gap-2" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." target="_blank" rel="noopener noreferrer">
-        <span class="material-symbols-outlined text-[18px] text-secondary">chat</span>
-        WhatsApp Us
-      </a>
-      <a class="w-full text-center font-label-lg text-label-lg px-4 py-3 rounded-full bg-gradient-to-r from-primary-container via-purple-600 to-secondary text-surface-container-lowest font-bold shadow-[0_0_24px_-4px_rgba(93,230,255,0.4)] flex items-center justify-center gap-2" href="contact.html#book-call">
-        <span class="material-symbols-outlined text-[18px]">calendar_today</span>
-        Book Free Strategy Call
-      </a>
-    </div>
-  </div>
-</header>
-
-  <main class="w-full pt-20 bg-background flex-1 pb-24 md:pb-0">
-    <div class="flex flex-col w-full text-on-surface antialiased overflow-hidden">
-      <div class="flex flex-col w-full text-slate-200 antialiased overflow-hidden">
-<!-- 1. HERO SECTION -->
-<section class="relative w-full px-6 lg:px-12 pt-16 pb-20 md:pt-24 md:pb-28 border-b border-white/5">
-<div class="max-w-7xl mx-auto flex flex-col lg:flex-row items-center gap-12 lg:gap-14">
-<!-- Left Column -->
-<div class="flex-1 space-y-7 text-left">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-800 bg-slate-900/80 text-xs font-mono text-slate-300">
-<span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-<span>Growth &amp; AI Engineering Partner</span>
-</div>
-<h1 class="font-headline-xl text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08]">
-          Grow Faster <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-cyan-300">with Zyntara</span>
-</h1>
-<p class="font-body-lg text-base sm:text-lg text-slate-400 max-w-xl leading-relaxed">
-          We combine high-performing websites, digital marketing, SEO, paid ads, and AI automation to help businesses attract more qualified leads and scale revenue.
-        </p>
-<div class="flex flex-wrap items-center gap-3.5 pt-2">
-<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-white text-slate-950 font-semibold text-sm hover:bg-slate-100 transition-all shadow-sm" href="contact.html#audit-section">
-<span>Get Free Growth Audit</span>
-<span class="material-symbols-outlined text-[17px]">arrow_forward</span>
-</a>
-<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-slate-800 bg-slate-900/60 hover:bg-slate-800 text-slate-200 text-sm font-medium transition-all" href="services.html">
-<span>Explore Services</span>
-</a>
-</div>
-<!-- Minimal Trust Badges -->
-<div class="pt-4 flex flex-wrap items-center gap-2 sm:gap-3 text-xs text-slate-400">
-<span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-800">Performance Marketing</span>
-<span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-800">AI Automation</span>
-<span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-800">SEO &amp; AEO</span>
-<span class="px-3 py-1 rounded-full bg-slate-900 border border-slate-800">Conversion Websites</span>
-</div>
-</div>
-<!-- Right Column: Realistic Agency Client Growth Dashboard -->
-<div class="flex-1 w-full max-w-xl lg:max-w-none">
-<div class="rounded-2xl border border-slate-800/90 bg-[#0D1322] shadow-2xl p-6 sm:p-7 space-y-6">
-<!-- Top Bar -->
-<div class="flex items-center justify-between border-b border-slate-800/80 pb-4">
-<div class="flex items-center gap-2.5">
-<span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-<div>
-<p class="text-xs font-semibold text-white tracking-tight">Live Growth Performance — Q1 Review</p>
-<p class="text-[11px] text-slate-400 font-mono">CLIENT COHORT: ENTERPRISE B2B &amp; D2C</p>
-</div>
-</div>
-<span class="text-[11px] font-mono text-slate-300 bg-slate-800/80 px-2.5 py-1 rounded-md border border-slate-700/50">Last 30 Days</span>
-</div>
-<!-- Real Agency Metrics -->
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-<div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/60">
-<div class="text-[11px] font-mono text-slate-400 mb-1">REVENUE</div>
-<div class="text-base font-bold text-white tracking-tight">$148,450</div>
-<div class="text-[10px] font-mono text-emerald-400 mt-1 flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">trending_up</span> +28.4%</div>
-</div>
-<div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/60">
-<div class="text-[11px] font-mono text-slate-400 mb-1">QUALIFIED LEADS</div>
-<div class="text-base font-bold text-white tracking-tight">482</div>
-<div class="text-[10px] font-mono text-emerald-400 mt-1 flex items-center gap-0.5"><span class="material-symbols-outlined text-[12px]">trending_up</span> +34.0%</div>
-</div>
-<div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/60">
-<div class="text-[11px] font-mono text-slate-400 mb-1">BLENDED ROAS</div>
-<div class="text-base font-bold text-white tracking-tight">4.2x</div>
-<div class="text-[10px] font-mono text-cyan-400 mt-1">Meta + Search</div>
-</div>
-<div class="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/60">
-<div class="text-[11px] font-mono text-slate-400 mb-1">ACQUISITION CPA</div>
-<div class="text-base font-bold text-white tracking-tight">$42.10</div>
-<div class="text-[10px] font-mono text-emerald-400 mt-1">-18% MoM</div>
-</div>
-</div>
-<!-- Realistic Growth Chart -->
-<div class="rounded-xl bg-slate-900/50 border border-slate-800/60 p-4 space-y-3">
-<div class="flex items-center justify-between text-xs">
-<span class="font-medium text-slate-300">Revenue Trajectory (6 Months)</span>
-<span class="font-mono text-[11px] text-cyan-400">Target Attainment: 114%</span>
-</div>
-<div class="h-28 flex items-end justify-between gap-2 pt-2 px-1 border-b border-slate-800">
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-slate-800 rounded-t h-10 hover:bg-slate-700 transition-colors"></div><span class="text-[10px] font-mono text-slate-500">Nov</span></div>
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-slate-800 rounded-t h-14 hover:bg-slate-700 transition-colors"></div><span class="text-[10px] font-mono text-slate-500">Dec</span></div>
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-slate-700 rounded-t h-16 hover:bg-slate-600 transition-colors"></div><span class="text-[10px] font-mono text-slate-500">Jan</span></div>
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-slate-700 rounded-t h-20 hover:bg-slate-600 transition-colors"></div><span class="text-[10px] font-mono text-slate-500">Feb</span></div>
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-cyan-600/80 rounded-t h-22 hover:bg-cyan-500 transition-colors"></div><span class="text-[10px] font-mono text-slate-500">Mar</span></div>
-<div class="flex-1 flex flex-col items-center gap-1.5"><div class="w-full bg-cyan-400 rounded-t h-26"></div><span class="text-[10px] font-mono text-cyan-400 font-semibold">Apr</span></div>
-</div>
-</div>
-<!-- Pipeline Channel Breakdown -->
-<div class="space-y-2 pt-1">
-<div class="flex justify-between items-center text-xs font-mono text-slate-400">
-<span>ACQUISITION CHANNEL ATTRIBUTION</span>
-<span class="text-slate-200">100% BLENDED</span>
-</div>
-<div class="h-2 w-full rounded-full bg-slate-800 overflow-hidden flex">
-<div class="bg-cyan-400 h-full" style="width: 38%" title="Paid Search: 38%"></div>
-<div class="bg-indigo-500 h-full" style="width: 32%" title="Paid Social: 32%"></div>
-<div class="bg-emerald-400 h-full" style="width: 22%" title="Organic &amp; AEO: 22%"></div>
-<div class="bg-amber-400 h-full" style="width: 8%" title="AI Inbound Chat: 8%"></div>
-</div>
-<div class="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1 text-[11px] text-slate-400 font-mono">
-<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-sm bg-cyan-400"></span>Search (38%)</span>
-<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-sm bg-indigo-500"></span>Paid Social (32%)</span>
-<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-sm bg-emerald-400"></span>SEO/AEO (22%)</span>
-<span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-sm bg-amber-400"></span>AI Chat (8%)</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 2. EDITORIAL SERVICES SECTION -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#070B14]" id="services-grid">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-<div class="max-w-2xl space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">CAPABILITIES &amp; ARCHITECTURE</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">Everything You Need to Grow Online</h2>
-<p class="text-base text-slate-400 leading-relaxed">
-          We replace fragmented freelancers with a cohesive technical and marketing engine engineered to capture demand, eliminate drop-off, and automate lead operations.
-        </p>
-</div>
-<a class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white transition-colors" href="contact.html#audit-section">
-<span>Discuss your custom scope</span>
-<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</a>
-</div>
-<!-- Asymmetric Editorial Grid -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
-<!-- Featured Pillar 1: Paid Advertising -->
-<div class="lg:col-span-7 rounded-2xl border border-slate-800 bg-[#0D1322] p-8 md:p-10 flex flex-col justify-between hover:border-slate-700 transition-all">
-<div class="space-y-5">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-mono text-cyan-400">
-<span class="material-symbols-outlined text-[14px]">insights</span>
-<span>CORE PILLAR 01</span>
-</div>
-<h3 class="font-headline-lg text-2xl font-bold text-white">Full-Funnel Paid Advertising &amp; Acquisition</h3>
-<p class="text-slate-400 text-sm leading-relaxed max-w-xl">
-          Unified Google Ads (High-intent Search, Performance Max, YouTube) and Meta Ads (Instagram &amp; Facebook algorithmic conversion funnels). We create high-converting creative variations, precision audience segments, and rigorous post-click lead nurture paths.
-        </p>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-slate-300">
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Performance Max &amp; Brand Protection</div>
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>Creative Testing Frameworks</div>
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>CPA &amp; ROAS Target Accountability</div>
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>First-party Server Side Tracking</div>
-</div>
-</div>
-<div class="mt-8 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-<span class="text-xs font-mono text-slate-400">MANAGED AD SPEND: $10K — $250K/MO</span>
-<a class="text-xs font-semibold text-white hover:text-cyan-400 inline-flex items-center gap-1 transition-colors" href="contact.html#audit-section">Audit existing campaigns <span class="material-symbols-outlined text-[14px]">chevron_right</span></a>
-</div>
-</div>
-<!-- Featured Pillar 2: AI Solutions & Voice -->
-<div class="lg:col-span-5 rounded-2xl border border-slate-800 bg-[#0D1322] p-8 md:p-10 flex flex-col justify-between hover:border-slate-700 transition-all">
-<div class="space-y-5">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-mono text-indigo-400">
-<span class="material-symbols-outlined text-[14px]">smart_toy</span>
-<span>CORE PILLAR 02</span>
-</div>
-<h3 class="font-headline-lg text-2xl font-bold text-white">Autonomous AI Systems &amp; Voice Agents</h3>
-<p class="text-slate-400 text-sm leading-relaxed">
-          Replace manual call routing and slow contact forms. We engineer customized website chat agents and conversational voice agents that respond instantly, qualify client budgets, and book appointments directly on your calendars 24/7.
-        </p>
-<div class="space-y-2 text-xs text-slate-300 pt-1">
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>Sub-second inbound voice response</div>
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>Automated calendar booking &amp; qualification</div>
-<div class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>Direct CRM synchronization (HubSpot, Salesforce)</div>
-</div>
-</div>
-<div class="mt-8 pt-6 border-t border-slate-800/80 flex items-center justify-between">
-<span class="text-xs font-mono text-emerald-400">99.8% INBOUND UPTIME</span>
-<a class="text-xs font-semibold text-white hover:text-cyan-400 inline-flex items-center gap-1 transition-colors" href="ai-solutions.html">Live demo preview <span class="material-symbols-outlined text-[14px]">chevron_right</span></a>
-</div>
-</div>
-<!-- 4 Clean Complementary Cards -->
-<div class="lg:col-span-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 p-6 space-y-4 hover:border-slate-700 transition-all">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">devices</span></div>
-<h4 class="font-headline-md text-lg font-bold text-white">Website &amp; App Development</h4>
-<p class="text-xs text-slate-400 leading-relaxed">Fast, responsive websites, bespoke web applications, and landing pages designed strictly for high conversion velocity.</p>
-</div>
-<div class="lg:col-span-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 p-6 space-y-4 hover:border-slate-700 transition-all">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">trending_up</span></div>
-<h4 class="font-headline-md text-lg font-bold text-white">Search Engine Optimization</h4>
-<p class="text-xs text-slate-400 leading-relaxed">Technical SEO audits, high-intent keyword clustering, content authority hubs, and sustainable long-term organic rank.</p>
-</div>
-<div class="lg:col-span-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 p-6 space-y-4 hover:border-slate-700 transition-all">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">neurology</span></div>
-<h4 class="font-headline-md text-lg font-bold text-white">Generative Engine Optimization (GEO)</h4>
-<p class="text-xs text-slate-400 leading-relaxed">Structure your digital entity and brand footprint so generative engines like ChatGPT, Claude, and Perplexity cite your business.</p>
-</div>
-<div class="lg:col-span-3 rounded-2xl border border-slate-800/80 bg-slate-900/40 p-6 space-y-4 hover:border-slate-700 transition-all">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">record_voice_over</span></div>
-<h4 class="font-headline-md text-lg font-bold text-white">Answer Engine Optimization (AEO)</h4>
-<p class="text-xs text-slate-400 leading-relaxed">Capture zero-click featured snippets, Google AI Overviews, and conversational voice search queries across all devices.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- 3. AI SOLUTIONS HIGHLIGHT -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#0A0F1A]" id="ai-solutions-section">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="max-w-2xl space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">PRACTICAL AUTOMATION</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">AI That Works for Your Business 24/7</h2>
-<p class="text-base text-slate-400 leading-relaxed">
-          No gimmicks. Practical computational systems that immediately capture leads, qualify customer budget, and eliminate costly response delays.
-        </p>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
-<!-- Feature 1: Website AI Chatbot -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-cyan-400">
-<span class="material-symbols-outlined text-[22px]">chat</span>
-</div>
-<h3 class="font-headline-md text-xl font-bold text-white">Website AI Chatbot</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-            Greets website visitors within 2 seconds, answers technical and pricing questions accurately, captures contact details, and books intro consultations.
-          </p>
-</div>
-<!-- Realistic UI preview -->
-<div class="rounded-xl border border-slate-800 bg-[#070B14] p-4 space-y-3 text-xs">
-<div class="flex items-center justify-between pb-2 border-b border-slate-800/80 text-[10px] font-mono text-slate-400">
-<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Live Inbound Visitor</span>
-<span>SESSION #1042</span>
-</div>
-<div class="bg-slate-800/60 p-2.5 rounded-lg text-slate-300">
-          "What is the average timeline to launch a custom web portal and ad funnel?"
-        </div>
-<div class="bg-slate-800 p-2.5 rounded-lg border-l-2 border-cyan-400 text-slate-200">
-          "Typically 3 to 4 weeks from audit to full deployment. Would you like to check available slots with our lead engineer tomorrow?"
-        </div>
-<div class="p-2 rounded bg-slate-900 border border-slate-800 text-[11px] text-cyan-300 flex items-center justify-between">
-<span>Booked: Thu 2:30 PM (Google Cal)</span>
-<span class="material-symbols-outlined text-[14px]">check</span>
-</div>
-</div>
-</div>
-<!-- Feature 2: AI Voice Agent -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-cyan-400">
-<span class="material-symbols-outlined text-[22px]">phone_in_talk</span>
-</div>
-<h3 class="font-headline-md text-xl font-bold text-white">AI Voice Agent</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-            Natural conversational phone agent answering incoming calls 24/7 with zero hold times. Analyzes caller intent and logs transcripts in real time.
-          </p>
-</div>
-<!-- Realistic Voice snippet -->
-<div class="rounded-xl border border-slate-800 bg-[#070B14] p-4 space-y-3 text-xs">
-<div class="flex items-center justify-between pb-2 border-b border-slate-800/80 text-[10px] font-mono text-slate-400">
-<span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>Call in Progress (01:14)</span>
-<span class="text-cyan-400 font-mono">LATENCY: 420ms</span>
-</div>
-<div class="space-y-1.5 text-[11px]">
-<p class="text-slate-400"><strong class="text-slate-300">Caller:</strong> "We need to scale our local clinic pipeline by at least 50 appointments monthly."</p>
-<p class="text-cyan-300"><strong class="text-white">Voice Agent:</strong> "Understood. Our healthcare growth model specifically achieves this. Let me lock in a strategy review with our director."</p>
-</div>
-<div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between text-[10px] font-mono text-slate-400">
-<span>Sentiment: High Intent</span>
-<span class="text-emerald-400">Budget Verified &gt; $5,000</span>
-</div>
-</div>
-</div>
-<!-- Feature 3: AI Business Automation -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<div class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-cyan-400">
-<span class="material-symbols-outlined text-[22px]">account_tree</span>
-</div>
-<h3 class="font-headline-md text-xl font-bold text-white">AI Business Automation</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-            Autonomous multi-step pipelines that connect ads, forms, CRM records, and team notifications without any manual data entry.
-          </p>
-</div>
-<!-- Multi-step workflow visual -->
-<div class="rounded-xl border border-slate-800 bg-[#070B14] p-4 space-y-2.5 text-xs font-mono">
-<div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between text-[11px]">
-<span class="text-slate-300">01. Inbound Lead Captured</span>
-<span class="text-emerald-400 text-[10px]">Instant</span>
-</div>
-<div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between text-[11px]">
-<span class="text-slate-300">02. CRM Enrichment &amp; Scoring</span>
-<span class="text-cyan-400 text-[10px]">Tier-1 VIP</span>
-</div>
-<div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between text-[11px]">
-<span class="text-slate-300">03. Smart Follow-up Dispatched</span>
-<span class="text-slate-400 text-[10px]">SMS + Email</span>
-</div>
-<div class="p-2 rounded bg-slate-900 border border-slate-800 flex items-center justify-between text-[11px]">
-<span class="text-slate-300">04. Slack Alert to Sales Rep</span>
-<span class="text-emerald-400 text-[10px]">Notified</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 4. WHY ZYNTARA (BUILT FOR REAL BUSINESS GROWTH) -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#070B14]" id="about-us">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="text-center max-w-2xl mx-auto space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">THE ZYNTARA ADVANTAGE</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">Built for Real Business Growth</h2>
-<p class="text-base text-slate-400">
-          We replace bloated agency retainers and generic advice with disciplined engineering, concrete metrics, and proactive collaboration.
-        </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-3">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">adjust</span></div>
-<h3 class="font-headline-sm text-lg font-bold text-white">Results-First Strategy</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Every ad spend dollar, design sprint, and code commit is measured against net client acquisition cost and booked revenue.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-3">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">precision_manufacturing</span></div>
-<h3 class="font-headline-sm text-lg font-bold text-white">Engineered Autonomy</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          We deploy robust AI systems that shorten response times from hours to seconds, closing customer drop-offs and lowering operating costs.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-3">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">hub</span></div>
-<h3 class="font-headline-sm text-lg font-bold text-white">Full-Service Agility</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Creative direction, paid ads, technical SEO, and AI software engineering work seamlessly together under a single team.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-3">
-<div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-cyan-400"><span class="material-symbols-outlined text-[20px]">monitoring</span></div>
-<h3 class="font-headline-sm text-lg font-bold text-white">Transparent Real-Time Data</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Zero vanity metrics or ambiguous monthly PDFs. You receive 24/7 visibility into lead attribution, CPA, and live ROAS dashboards.
-        </p>
-</div>
-</div>
-</div>
-</section>
-<!-- 5. METHODICAL PROCESS (4 PHASES) -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#0A0F1A]">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="text-center max-w-2xl mx-auto space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">METHODICAL ROADMAP</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">How Zyntara Grows Your Business</h2>
-<p class="text-base text-slate-400">
-          A disciplined, institutional approach designed to de-risk marketing expenditure and compound results.
-        </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-4">
-<span class="text-2xl font-mono font-bold text-cyan-400">01</span>
-<h3 class="font-headline-sm text-lg font-bold text-white">Discovery &amp; Strategy Call</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          We evaluate your current customer economics, sales cycles, traffic bottlenecks, and target revenue milestones for the upcoming quarter.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-4">
-<span class="text-2xl font-mono font-bold text-cyan-400">02</span>
-<h3 class="font-headline-sm text-lg font-bold text-white">Comprehensive Growth Audit</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          We perform an exhaustive audit of your website conversion rate, search visibility, paid ad metrics, and opportunities for automated AI capture.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-4">
-<span class="text-2xl font-mono font-bold text-cyan-400">03</span>
-<h3 class="font-headline-sm text-lg font-bold text-white">Tailored Roadmap &amp; Setup</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          We architect your system: modern landing pages, targeted Google/Meta ad funnels, and integrated 24/7 AI chatbots and voice agents.
-        </p>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-7 space-y-4">
-<span class="text-2xl font-mono font-bold text-cyan-400">04</span>
-<h3 class="font-headline-sm text-lg font-bold text-white">Execution, Testing &amp; Scale</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Continuous testing of creative hooks, bid strategy adjustments, conversion rate optimization, and scaling profitable channels aggressively.
-        </p>
-</div>
-</div>
-</div>
-</section>
-<!-- 6. RESULTS THAT SPEAK (CASE STUDIES) -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#070B14]" id="case-studies">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-<div class="max-w-2xl space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">VERIFIED PERFORMANCE</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">Results That Speak</h2>
-<p class="text-base text-slate-400">
-          Realistic case studies with clear attribution across consumer, local services, and enterprise software.
-        </p>
-</div>
-<a class="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white transition-colors" href="contact.html#audit-section">
-<span>Review case documentation</span>
-<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</a>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-<!-- Case 1 -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider">DIRECT-TO-CONSUMER BRAND</span>
-<h3 class="font-headline-md text-lg font-bold text-white">Scaled revenue from $45k to $170k/mo with Meta Ads &amp; creative testing</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Restructured catalog campaigns into high-converting user journey funnels combined with automated instant messaging for abandoned cart recovery.
-        </p>
-</div>
-<div class="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-<div class="text-2xl font-bold text-white">4.1x Blended ROAS</div>
-<p class="text-[11px] font-mono text-slate-400">+$125,000 Monthly Revenue Growth</p>
-</div>
-</div>
-<!-- Case 2 -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider">REGIONAL SERVICE FIRM</span>
-<h3 class="font-headline-md text-lg font-bold text-white">Generated 340+ pre-qualified consultation bookings in 90 days</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Combined high-intent Google Search ads with a 24/7 AI Voice Agent that answers after-hours phone calls and schedules visits in real time.
-        </p>
-</div>
-<div class="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-<div class="text-2xl font-bold text-white">+74% Conversion Rate</div>
-<p class="text-[11px] font-mono text-slate-400">Zero Missed After-Hours Inquiries</p>
-</div>
-</div>
-<!-- Case 3 -->
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 flex flex-col justify-between space-y-6">
-<div class="space-y-4">
-<span class="text-[11px] font-mono text-cyan-400 uppercase tracking-wider">B2B SAAS PLATFORM</span>
-<h3 class="font-headline-md text-lg font-bold text-white">Captured organic authority across Perplexity, ChatGPT, and Google</h3>
-<p class="text-xs text-slate-400 leading-relaxed">
-          Engineered structured comparison architecture, semantic schema, and Generative Engine Optimization (GEO) to win direct AI citation slots.
-        </p>
-</div>
-<div class="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-1">
-<div class="text-2xl font-bold text-white">+185% Organic Inbound</div>
-<p class="text-[11px] font-mono text-slate-400">Top-3 Source Citations in AI Answers</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 7. AUTHENTIC TESTIMONIALS -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#0A0F1A]">
-<div class="max-w-7xl mx-auto space-y-16">
-<div class="text-center max-w-2xl mx-auto space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">PARTNER REPUTATION</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">What Growth Leaders Say</h2>
-<p class="text-base text-slate-400">
-          Straightforward perspectives from founders who scaled revenue with Zyntara.
-        </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 space-y-6">
-<p class="text-sm text-slate-300 leading-relaxed italic">
-          "Zyntara's combination of performance advertising and automated lead qualification completely shifted our pipeline quality. Instead of spending hours chasing unqualified leads, our calendar is filled with serious prospective clients."
-        </p>
-<div class="flex items-center gap-3.5 pt-2 border-t border-slate-800/80">
-<div class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-bold text-sm text-cyan-400">RS</div>
-<div>
-<div class="text-xs font-semibold text-white">Rahul Sharma</div>
-<div class="text-[11px] text-slate-400">Founder &amp; CEO, Apex D2C Brands</div>
-</div>
-</div>
-</div>
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 space-y-6">
-<p class="text-sm text-slate-300 leading-relaxed italic">
-          "The custom landing pages combined with their 24/7 AI voice dispatcher brought immediate return on ad spend. We captured over 80 consultation calls in our first month that previously would have slipped through our voicemail."
-        </p>
-<div class="flex items-center gap-3.5 pt-2 border-t border-slate-800/80">
-<div class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-bold text-sm text-indigo-400">PM</div>
-<div>
-<div class="text-xs font-semibold text-white">Priya Mehta</div>
-<div class="text-[11px] text-slate-400">Managing Partner, Elevate Legal Advisory</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 8. PROFESSIONAL GROWTH AUDIT SECTION -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#070B14]" id="audit-section">
-<div class="max-w-7xl mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-<!-- Left Side: Deliverables -->
-<div class="lg:col-span-5 space-y-8">
-<div class="space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">NO PRESSURE CONSULTATION</p>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white">Get Your Free Growth Audit</h2>
-<p class="text-sm text-slate-400 leading-relaxed">
-          Claim an exhaustive, 5-point diagnosis of your website conversion friction, advertising leaks, organic positioning, and AI automation opportunities ($1,500 consulting value, 100% complimentary).
-        </p>
-</div>
-<div class="space-y-4 pt-1">
-<p class="text-xs font-mono uppercase tracking-wider text-slate-300 font-semibold">What Your Audit Delivers:</p>
-<div class="space-y-3 text-xs">
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-cyan-400 text-[18px] shrink-0 mt-0.5">check_circle</span>
-<div><strong class="text-white">Conversion &amp; UX Friction Analysis</strong> — Identification of exact drop-off points on mobile and desktop landing pages.</div>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-cyan-400 text-[18px] shrink-0 mt-0.5">check_circle</span>
-<div><strong class="text-white">Paid Ad Efficiency &amp; Budget Audit</strong> — Discover wasted spend and keyword attribution gaps across Meta and Google Ads.</div>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-cyan-400 text-[18px] shrink-0 mt-0.5">check_circle</span>
-<div><strong class="text-white">SEO, GEO &amp; AEO Authority Benchmark</strong> — How discoverable your company is across Google search and ChatGPT/Perplexity AI engines.</div>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-cyan-400 text-[18px] shrink-0 mt-0.5">check_circle</span>
-<div><strong class="text-white">AI Automation Opportunity Map</strong> — Clear blueprint for deploying 24/7 web chat and voice agents to capture inbound leads immediately.</div>
-</div>
-<div class="flex items-start gap-3">
-<span class="material-symbols-outlined text-cyan-400 text-[18px] shrink-0 mt-0.5">check_circle</span>
-<div><strong class="text-white">Actionable 90-Day Execution Roadmap</strong> — Step-by-step priority ranking tailored to your budget and growth targets.</div>
-</div>
-</div>
-</div>
-<div class="p-4 rounded-xl border border-slate-800 bg-[#0D1322] flex items-center justify-between gap-4">
-<div class="text-xs">
-<div class="font-semibold text-white">Prefer a direct conversation?</div>
-<div class="text-slate-400 text-[11px]">Chat directly with our solutions team on WhatsApp.</div>
-</div>
-<a class="px-4 py-2 rounded-full border border-slate-700 bg-slate-800 text-xs font-medium text-white hover:bg-slate-700 transition-all shrink-0" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." rel="noopener noreferrer" target="_blank">
-          Open WhatsApp
-        </a>
-</div>
-</div>
-<!-- Right Side: Refined Form -->
-<div class="lg:col-span-7">
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-8 md:p-10 space-y-6">
-<form class="space-y-4" id="growthAuditForm" onsubmit="event.preventDefault(); document.getElementById('formSuccess').classList.remove('hidden');">
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Full Name *</label>
-<input class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-white placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 text-xs transition-all" placeholder="Sarah Jenkins" required="" type="text">
-</div>
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Business Name *</label>
-<input class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-white placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 text-xs transition-all" placeholder="Nexus Health Tech" required="" type="text">
-</div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Work Email *</label>
-<input class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-white placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 text-xs transition-all" placeholder="sarah@nexushealth.com" required="" type="email">
-</div>
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Phone Number *</label>
-<input class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-white placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 text-xs transition-all" placeholder="+1 (555) 234-5678" required="" type="tel">
-</div>
-</div>
-<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Service Needed *</label>
-<select class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-slate-200 focus:outline-none focus:border-cyan-500 text-xs transition-all" required="">
-<option disabled="" selected="" value="">Select priority growth area</option>
-<option value="complete-ai">Complete AI Solutions (Chatbots &amp; Voice)</option>
-<option value="meta-google-ads">Meta &amp; Google Paid Acquisition</option>
-<option value="seo-geo-aeo">SEO, GEO &amp; AEO Search Package</option>
-<option value="web-dev">High-Converting Website Development</option>
-<option value="comprehensive">Comprehensive Growth Retainer</option>
-</select>
-</div>
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Monthly Growth Budget</label>
-<select class="w-full h-11 px-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-slate-200 focus:outline-none focus:border-cyan-500 text-xs transition-all">
-<option value="tier-1">&lt; $3,000 / month</option>
-<option selected="" value="tier-2">$3,000 – $7,500 / month</option>
-<option value="tier-3">$7,500 – $20,000 / month</option>
-<option value="tier-4">$20,000+ / month (Enterprise)</option>
-</select>
-</div>
-</div>
-<div class="space-y-1.5">
-<label class="text-xs font-semibold text-slate-300 block">Current Bottleneck or Goal</label>
-<textarea class="w-full p-3.5 rounded-lg border border-slate-800 bg-[#070B14] text-white placeholder:text-slate-600 focus:outline-none focus:border-cyan-500 text-xs transition-all resize-none" placeholder="Briefly describe what you're looking to solve or scale..." rows="3"></textarea>
-</div>
-<button class="w-full py-3.5 rounded-full bg-white text-slate-950 font-semibold text-xs hover:bg-slate-100 transition-all flex items-center justify-center gap-2 cursor-pointer shadow-sm" type="submit">
-<span>Submit Growth Audit Request</span>
-<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-</button>
-<div class="hidden p-3 rounded-lg bg-emerald-500/10 border border-emerald-500/20 text-center text-xs text-emerald-300" id="formSuccess">
-            ✓ Audit request received. Our senior growth engineer will review your site and respond within 24 hours.
-          </div>
-<p class="text-center text-[11px] font-mono text-slate-400 flex items-center justify-center gap-1.5 pt-1">
-<span class="material-symbols-outlined text-[14px]">lock</span>
-<span>Confidential assessment. We never share or sell contact data.</span>
-</p>
-</form>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- 9. FAQ ACCORDION -->
-<section class="w-full px-6 lg:px-12 py-24 border-b border-white/5 bg-[#0A0F1A]">
-<div class="max-w-3xl mx-auto space-y-12">
-<div class="text-center space-y-3">
-<p class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">FREQUENTLY ASKED QUESTIONS</p>
-<h2 class="font-headline-xl text-3xl font-bold tracking-tight text-white">Clear Answers for Clear Results</h2>
-<p class="text-sm text-slate-400">Everything you need to know about partnering with Zyntara.</p>
-</div>
-<div class="space-y-3" id="faqAccordion">
-<div class="faq-item rounded-xl border border-slate-800 bg-[#0D1322] transition-colors">
-<button class="faq-toggle w-full p-5 text-left flex items-center justify-between gap-4 text-sm font-semibold text-white cursor-pointer" type="button">
-<span>What services does Zyntara provide?</span>
-<span class="faq-icon material-symbols-outlined text-slate-400 text-[18px] transition-transform duration-200">expand_more</span>
-</button>
-<div class="faq-content px-5 pb-5 hidden text-xs text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
-          Zyntara is a full-service digital growth agency. We engineer conversion-focused websites, manage high-ROAS Meta and Google ad campaigns, optimize businesses for traditional SEO as well as Generative Engine Optimization (GEO) &amp; Answer Engine Optimization (AEO), and implement custom AI automations including 24/7 web chatbots and autonomous voice agents.
-        </div>
-</div>
-<div class="faq-item rounded-xl border border-slate-800 bg-[#0D1322] transition-colors">
-<button class="faq-toggle w-full p-5 text-left flex items-center justify-between gap-4 text-sm font-semibold text-white cursor-pointer" type="button">
-<span>Do you work with small and growing businesses?</span>
-<span class="faq-icon material-symbols-outlined text-slate-400 text-[18px] transition-transform duration-200">expand_more</span>
-</button>
-<div class="faq-content px-5 pb-5 hidden text-xs text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
-          Yes. While we build enterprise-grade software and funnels, our engagements are designed modularly. We partner with ambitious growing companies, local service providers, and established businesses ready to accelerate customer acquisition and automate repetitive support.
-        </div>
-</div>
-<div class="faq-item rounded-xl border border-slate-800 bg-[#0D1322] transition-colors">
-<button class="faq-toggle w-full p-5 text-left flex items-center justify-between gap-4 text-sm font-semibold text-white cursor-pointer" type="button">
-<span>How does an AI chatbot help my business?</span>
-<span class="faq-icon material-symbols-outlined text-slate-400 text-[18px] transition-transform duration-200">expand_more</span>
-</button>
-<div class="faq-content px-5 pb-5 hidden text-xs text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
-          Traditional web forms have high drop-off rates because prospective buyers demand immediate answers. An AI Chatbot responds in real-time, answers common questions, pre-qualifies client budget, and logs booked meetings straight into your calendar 24/7.
-        </div>
-</div>
-<div class="faq-item rounded-xl border border-slate-800 bg-[#0D1322] transition-colors">
-<button class="faq-toggle w-full p-5 text-left flex items-center justify-between gap-4 text-sm font-semibold text-white cursor-pointer" type="button">
-<span>Can Zyntara manage our Google and Meta Ads?</span>
-<span class="faq-icon material-symbols-outlined text-slate-400 text-[18px] transition-transform duration-200">expand_more</span>
-</button>
-<div class="faq-content px-5 pb-5 hidden text-xs text-slate-400 leading-relaxed border-t border-slate-800/80 pt-3">
-          Yes. We manage end-to-end paid acquisition: creative strategy, ad copy, video direction, audience structuring, conversion tracking, and ongoing bid optimization to maximize net return on ad spend.
-        </div>
-</div>
-</div>
-</div>
-</section>
-<!-- 10. REFINED CALL TO ACTION BANNER -->
-<section class="w-full px-6 lg:px-12 py-20 bg-[#070B14]">
-<div class="max-w-5xl mx-auto">
-<div class="rounded-2xl border border-slate-800 bg-[#0D1322] p-10 md:p-14 text-center space-y-6">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800 border border-slate-700 text-xs font-mono text-cyan-400">
-<span>SCALABLE DIGITAL ACQUISITION</span>
-</div>
-<h2 class="font-headline-xl text-3xl sm:text-4xl font-bold tracking-tight text-white max-w-xl mx-auto">
-        Ready to Grow with Zyntara?
-      </h2>
-<p class="text-sm text-slate-400 max-w-xl mx-auto leading-relaxed">
-        Schedule a complimentary 30-minute growth strategy session. Get an actionable blueprint to attract high-intent customers with modern digital marketing, conversion websites, and autonomous AI.
-      </p>
-<div class="flex flex-wrap items-center justify-center gap-3.5 pt-2">
-<a class="px-6 py-3 rounded-full bg-white text-slate-950 font-semibold text-xs hover:bg-slate-100 transition-all shadow-sm" href="contact.html#audit-section">
-        Book Free Strategy Call
-      </a>
-<a class="px-6 py-3 rounded-full border border-slate-700 bg-slate-900 text-slate-200 hover:text-white hover:bg-slate-800 font-medium text-xs transition-all flex items-center gap-2" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[16px]">chat</span>
-<span>Chat on WhatsApp</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-<!-- 11. FLOATING WHATSAPP BUTTON -->
-<a aria-label="Direct WhatsApp Chat" class="hidden md:flex fixed bottom-7 right-7 z-50 w-12 h-12 rounded-full bg-emerald-500 text-white items-center justify-center shadow-lg hover:bg-emerald-400 transition-all" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." rel="noopener noreferrer" target="_blank">
-<span class="material-symbols-outlined text-[24px]">chat</span>
-</a>
-<script>
-    document.querySelectorAll('.faq-toggle').forEach(button => {
-      button.addEventListener('click', () => {
-        const item = button.closest('.faq-item');
-        const content = item.querySelector('.faq-content');
-        const icon = item.querySelector('.faq-icon');
-        const isHidden = content.classList.contains('hidden');
-
-        document.querySelectorAll('.faq-item').forEach(otherItem => {
-          otherItem.querySelector('.faq-content').classList.add('hidden');
-          otherItem.querySelector('.faq-icon').classList.remove('rotate-180');
-        });
-
-        if (isHidden) {
-          content.classList.remove('hidden');
-          icon.classList.add('rotate-180');
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
         }
-      });
-    });
+      }
+    };
   </script>
+  <style>
+    html, body { background-color: #FFFFFF; color: #17202D; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+<body class="site-page bg-white text-slate-800 antialiased min-h-screen flex flex-col">
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="wordmark" href="index.html" aria-label="Zyntra home">Zyntra</a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <div class="services-nav">
+        <a href="services.html" aria-haspopup="true">Services</a>
+        <div class="service-menu"><a href="web-development.html" class="service-menu-link">
+          <span>Website Development</span><small>Fast, accessible marketing websites and landing pages.</small>
+        </a>
+<a href="app-development.html" class="service-menu-link">
+          <span>Application Development</span><small>Custom web apps, client portals, and internal business tools.</small>
+        </a>
+<a href="seo-services.html" class="service-menu-link">
+          <span>Search Engine Optimization (SEO)</span><small>Technical site health, on-page structure, and search visibility.</small>
+        </a>
+<a href="geo-services.html" class="service-menu-link">
+          <span>Generative Engine Optimization (GEO)</span><small>Structured entity clarity for modern AI search tools.</small>
+        </a>
+<a href="aeo-services.html" class="service-menu-link">
+          <span>Answer Engine Optimization (AEO)</span><small>Clear Q&amp;A formatting and FAQ markup for direct search answers.</small>
+        </a>
+<a href="digital-marketing.html" class="service-menu-link">
+          <span>Social Media Marketing</span><small>Plan and manage useful, consistent content for your social channels.</small>
+        </a>
+<a href="meta-ads.html" class="service-menu-link">
+          <span>Meta Ads (Facebook &amp; Instagram)</span><small>Structured Facebook and Instagram campaigns with clear tracking.</small>
+        </a>
+<a href="google-ads.html" class="service-menu-link">
+          <span>Google Ads (Search &amp; Display)</span><small>High-intent Search campaigns with strict keyword hygiene.</small>
+        </a>
+<a href="ai-solutions.html" class="service-menu-link">
+          <span>AI Automation</span><small>Automate repeatable operations with clear rules and handoffs.</small>
+        </a>
+<a href="ai-chatbots-voice.html" class="service-menu-link">
+          <span>AI Chatbots &amp; Voice Agents</span><small>Answer common questions and route requests with clear escalation paths.</small>
+        </a><a class="service-menu-all" href="services.html">All services</a></div>
+      </div>
+      <a href="insights.html">Insights</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="button button-primary header-cta" href="contact.html#inquiry-form">Discuss your project</a>
+    <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Open navigation">Menu</button>
+  </div>
+  <nav id="mobile-nav-drawer" class="mobile-nav hidden" aria-label="Mobile navigation">
+    <a href="index.html">Home</a><a href="about.html">About</a>
+    <button type="button" id="mobile-services-toggle" aria-expanded="false" aria-controls="mobile-services-list">Services</button>
+    <div id="mobile-services-list" class="mobile-service-list hidden"><a href="services.html">All services</a><a href="web-development.html">Website Development</a>
+<a href="app-development.html">Application Development</a>
+<a href="seo-services.html">Search Engine Optimization (SEO)</a>
+<a href="geo-services.html">Generative Engine Optimization (GEO)</a>
+<a href="aeo-services.html">Answer Engine Optimization (AEO)</a>
+<a href="digital-marketing.html">Social Media Marketing</a>
+<a href="meta-ads.html">Meta Ads (Facebook &amp; Instagram)</a>
+<a href="google-ads.html">Google Ads (Search &amp; Display)</a>
+<a href="ai-solutions.html">AI Automation</a>
+<a href="ai-chatbots-voice.html">AI Chatbots &amp; Voice Agents</a></div>
+    <a href="insights.html">Insights</a><a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main class="flex-1">
+<section class="site-hero border-b border-slate-800 py-16"><div class="page-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M54 247 142 93l82 47-87 153Z" fill="#2458c6"/><path d="m160 292 91-151 86 50-88 151Z" fill="#17202d"/><path d="m260 110 66-50 93 56-68 51Z" fill="#d6dfeb"/><path d="M77 258h284" stroke="#f3bf62" stroke-width="7"/><circle cx="350" cy="93" r="12" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
 </div>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl space-y-4">
+      <div class="text-xs font-mono uppercase tracking-wider text-sky-400">Services Directory</div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Services &amp; Technical Capabilities</h1>
+      <p class="text-base text-slate-300 leading-relaxed">
+        Every engagement at Zyntra is scoped around concrete deliverables: clean code, verifiable analytics tracking, and direct communication.
+      </p>
     </div>
-  </main>
+  </div>
+</section>
 
-  <div class="md:hidden fixed bottom-4 left-4 right-4 z-40 bg-surface-container-high/95 backdrop-blur-xl p-2 rounded-full border border-outline-variant/40 shadow-[0_4px_24px_rgba(0,0,0,0.6)] flex items-center gap-2">
-  <a class="flex-1 text-center font-label-md text-label-md py-2.5 px-3 rounded-full bg-surface-container text-on-surface flex items-center justify-center gap-1.5 border border-outline-variant/30 hover:bg-surface-container-highest transition-colors" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." target="_blank" rel="noopener noreferrer">
-    <span class="material-symbols-outlined text-[16px] text-secondary">chat</span>
-    <span>WhatsApp</span>
-  </a>
-  <a class="flex-1 text-center font-label-md text-label-md py-2.5 px-3 rounded-full bg-gradient-to-r from-primary-container via-purple-600 to-secondary text-surface-container-lowest font-bold flex items-center justify-center gap-1.5 shadow-[0_0_16px_rgba(93,230,255,0.35)] hover:opacity-95 transition-all" href="contact.html#book-call">
-    <span class="material-symbols-outlined text-[16px]">bolt</span>
-    <span>Strategy Call</span>
-  </a>
+<section class="py-16">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M48 239 190 92l66 37-138 148Z" fill="#2458c6"/><path d="m118 275 138-146 111 64-137 147Z" fill="#17202d"/><path d="m190 92 64-31 109 62-107 31Z" fill="#d6dfeb"/><path d="m86 238 105-111m64 42 91 52" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/><circle cx="344" cy="232" r="14" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
 </div>
-  <footer class="w-full bg-surface-container-lowest py-16 border-t border-outline-variant/20 shadow-[0_-1px_12px_rgba(0,0,0,0.4)]">
-  <div class="max-w-7xl mx-auto px-6 lg:px-12">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
-      <!-- Col 1: Brand Info -->
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Engineering</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Website Development</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">We design and build custom websites without bloated page builders. Every site is structured around clear service messaging, mobile usability, clean semantic HTML, and direct inquiry workflows.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Information Architecture</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Responsive Front-End Code</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Technical SEO Foundations</span></li>
+          </ul>
+        </div>
+        <a href="web-development.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><rect x="64" y="72" width="225" height="190" rx="4" fill="#17202d"/><rect x="88" y="96" width="178" height="142" fill="#f5f7fa"/><path d="M110 126h82m-82 19h130m-130 19h98" stroke="#a9b5c5" stroke-width="5" stroke-linecap="round"/><path d="M232 197h102v83H232z" fill="#2458c6"/><path d="m255 239 18 17 37-42" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M82 280h145" stroke="#a9b5c5" stroke-width="4"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Engineering</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Application Development</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">When off-the-shelf spreadsheets or SaaS subscriptions no longer fit your workflow, we build focused web applications, customer portals, and administrative dashboards with clear data models.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Customer &amp; Client Portals</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Internal Operations Dashboards</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>API &amp; Database Integration</span></li>
+          </ul>
+        </div>
+        <a href="app-development.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><circle cx="205" cy="161" r="101" fill="#2458c6"/><circle cx="205" cy="161" r="61" fill="none" stroke="#fff" stroke-width="5" opacity=".85"/><path d="m254 211 84 78" stroke="#17202d" stroke-width="20" stroke-linecap="square"/><path d="M105 161h200M205 61v200" stroke="#dce7ff" stroke-width="2" opacity=".8"/><circle cx="205" cy="161" r="10" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Search Visibility</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Search Engine Optimization (SEO)</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Sustainable organic search visibility depends on clean site architecture, crawlable pages, accurate metadata, and content that directly answers what prospective customers search for.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Technical Crawl &amp; Indexing Audit</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Page Speed &amp; Core Web Vitals</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Search Intent Mapping</span></li>
+          </ul>
+        </div>
+        <a href="seo-services.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M72 248a147 147 0 0 1 294 0" fill="none" stroke="#17202d" stroke-width="16"/><path d="M116 248a103 103 0 0 1 206 0" fill="none" stroke="#2458c6" stroke-width="13"/><path d="M163 248a56 56 0 0 1 112 0" fill="none" stroke="#aab6c6" stroke-width="10"/><circle cx="219" cy="248" r="11" fill="#f3bf62"/><path d="m91 90 74 47m192-54-73 55" stroke="#17202d" stroke-width="3"/><circle cx="91" cy="90" r="9" fill="#2458c6"/><circle cx="357" cy="83" r="9" fill="#2458c6"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Search Visibility</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Generative Engine Optimization (GEO)</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">When buyers ask tools like ChatGPT, Perplexity, or Google AI Overviews to compare vendors, those systems rely on clear, factual, machine-readable information across your domain and public profiles.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Clear Entity &amp; Service Definitions</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Schema &amp; Structured Metadata</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Factual Comparison &amp; FAQ Copy</span></li>
+          </ul>
+        </div>
+        <a href="geo-services.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M82 78h230l48 48v150H82Z" fill="#fff" stroke="#17202d" stroke-width="5"/><path d="M312 78v52h48" fill="#dce7ff" stroke="#17202d" stroke-width="5"/><path d="M121 163h155M121 190h120M121 217h176" stroke="#aab6c6" stroke-width="8" stroke-linecap="square"/><path d="m122 116 13 13 25-29" fill="none" stroke="#2458c6" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/><path d="M276 263h54" stroke="#f3bf62" stroke-width="8"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Search Visibility</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Answer Engine Optimization (AEO)</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Users increasingly search with full questions rather than short keywords. Answer Engine Optimization structures your service documentation and FAQs so search engines can surface accurate, direct answers.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Question-First Page Structure</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Valid FAQ &amp; HowTo Schema</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Comparison &amp; Specification Tables</span></li>
+          </ul>
+        </div>
+        <a href="aeo-services.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M68 82h210v130H168l-48 42v-42H68Z" fill="#17202d"/><path d="M182 150h200v122H284l-43 38v-38h-59Z" fill="#2458c6"/><path d="M105 126h118m-118 24h76" stroke="#dce7ff" stroke-width="7" stroke-linecap="square"/><path d="M220 191h122m-122 23h82" stroke="#fff" stroke-width="7" stroke-linecap="square"/><circle cx="344" cy="91" r="10" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Social Media</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Social Media Marketing</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">We help businesses plan and manage an organic social presence with clear audience priorities, consistent messaging, and a practical publishing workflow. Channels and content are selected to fit your business and the assets available.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Channel and Audience Plan</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Content Calendar and Copy</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Format-Specific Creative Briefs</span></li>
+          </ul>
+        </div>
+        <a href="digital-marketing.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="m69 250 98-151 81 50-98 151Z" fill="#2458c6"/><path d="m184 286 92-139 80 49-92 139Z" fill="#17202d"/><path d="m264 92 64-37 79 49-64 37Z" fill="#d6dfeb"/><path d="M73 283c56-70 78-62 112-31 33 30 56 13 85-31 31-47 62-57 114-38" fill="none" stroke="#f3bf62" stroke-width="8"/><circle cx="73" cy="283" r="10" fill="#f3bf62"/><circle cx="384" cy="183" r="10" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Acquisition</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Meta Ads (Facebook &amp; Instagram)</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Meta campaigns work when the offer is specific, the creative communicates clearly in the first few seconds, and the destination landing page continues the exact same message.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Account &amp; Pixel Setup</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Campaign &amp; Ad Set Structure</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Clear Ad Copy &amp; Creative Briefs</span></li>
+          </ul>
+        </div>
+        <a href="meta-ads.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M65 260h83V126H65Zm112 0h83V83h-83Zm112 0h83V157h-83Z" fill="#17202d"/><path d="M65 126h83v134H65Z" fill="#2458c6"/><path d="M177 83h83v177h-83Z" fill="#d6dfeb"/><path d="M289 157h83v103h-83Z" fill="#2458c6"/><path d="M73 294h295" stroke="#aab6c6" stroke-width="5"/><path d="M91 103 196 57l112 40" fill="none" stroke="#f3bf62" stroke-width="7"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Acquisition</div>
+          <h2 class="text-xl font-semibold text-white mb-2">Google Ads (Search &amp; Display)</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Google Search captures buyers actively looking for a solution. Poor match-type controls and missing negative keywords quickly burn budget on irrelevant queries. We build tightly structured campaigns focused on buyer intent.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Intent-Focused Keyword Structure</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Active Negative Keyword Hygiene</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Specific Ad Extensions &amp; Copy</span></li>
+          </ul>
+        </div>
+        <a href="google-ads.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M88 240c0-48 34-82 79-82h67m0 0-35-35m35 35-35 35m105-84c45 0 80 34 80 80s-35 80-80 80h-72" fill="none" stroke="#17202d" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/><circle cx="88" cy="240" r="25" fill="#2458c6"/><circle cx="235" cy="158" r="32" fill="#dce7ff" stroke="#2458c6" stroke-width="7"/><circle cx="304" cy="239" r="25" fill="#f3bf62"/><path d="M235 190v50h69" fill="none" stroke="#2458c6" stroke-width="7"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Automation</div>
+          <h2 class="text-xl font-semibold text-white mb-2">AI Automation</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Automation works best on repetitive, well-defined tasks: answering common documentation questions, routing form inquiries to the right person, and syncing records between your website and CRM.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Scoped Website Support Assistants</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Lead Routing &amp; Notifications</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>CRM &amp; Spreadsheet Sync</span></li>
+          </ul>
+        </div>
+        <a href="ai-solutions.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+      <div class="service-directory-card p-6 bg-[#111827] border border-slate-800 rounded-lg flex flex-col justify-between">
+        <div>
+          <div class="service-card-art" aria-hidden="true">
+  <svg class="brand-art" viewBox="0 0 440 340" xmlns="http://www.w3.org/2000/svg" focusable="false">
+    <rect x="6" y="6" width="428" height="328" rx="6" fill="#f2f5f9"/>
+    <path d="M30 302H410M30 38H410" stroke="#dbe2eb" stroke-width="1"/>
+    <g class="art-orbit"><path d="M72 102h238v120H187l-52 45v-45H72Z" fill="#2458c6"/><path d="M182 175h208v108H281l-44 39v-39h-55Z" fill="#17202d"/><path d="M111 147h142m-142 24h94" stroke="#fff" stroke-width="7" stroke-linecap="square"/><circle cx="229" cy="225" r="6" fill="#f3bf62"/><circle cx="252" cy="225" r="6" fill="#f3bf62"/><circle cx="275" cy="225" r="6" fill="#f3bf62"/></g>
+    <path class="art-trace" pathLength="100" d="M28 318H412" fill="none" stroke="#2458c6" stroke-width="2" opacity=".55"/>
+  </svg>
+</div>
+          <div class="text-xs font-mono uppercase tracking-wider text-sky-400 mb-2">Automation</div>
+          <h2 class="text-xl font-semibold text-white mb-2">AI Chatbots &amp; Voice Agents</h2>
+          <p class="text-sm text-slate-400 leading-relaxed mb-4">Customer-facing assistants should answer only from approved business information, collect only the details needed for the next step, and hand uncertain or sensitive requests to a person.</p>
+          <ul class="space-y-2 mb-6">
+            <li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Approved Knowledge Sources</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Chat or Voice Interface</span></li><li class="flex items-start gap-2 text-xs text-slate-300"><svg class="w-4 h-4 shrink-0 text-sky-400 mt-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 01.143 1.052l-8 10.5a.75.75 0 01-1.127.075l-4.5-4.5a.75.75 0 011.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 011.05-.143z" clip-rule="evenodd"/></svg><span>Human Handoff</span></li>
+          </ul>
+        </div>
+        <a href="ai-chatbots-voice.html" class="inline-flex items-center gap-1.5 text-sm font-medium text-blue-400 hover:text-blue-300">
+          <span>Read full scope</span>
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
+        </a>
+      </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer bg-[#080B12] border-t border-slate-800 mt-auto">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
       <div class="space-y-4">
-        <div class="flex items-center gap-3">
-          <img alt="Zyntara Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCq9AlNczhf-jQxlMKyyd0OYbMoZBh_Df4x_UkceZ5NzeRu4Mc9Sni9_-9mOA-lT76uaFOXSkvKlVCnmq4sITcWZ22fOdyEMSj_liQSbLVQPHrsNzjN5csM08rgThw1jljuaFQpZp9HHlFjB4DREMTGKAM239ZJUMJr1yhXI6Vp4393YzT6yNg2JHm6lTyh2pAaMhVrLmn809jmxhs-uSCZLGI93kBnG2z-S_kAu3m1GQ">
-          <span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight">Zyntara</span>
-        </div>
-        <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-          Enterprise AI automation, generative engine visibility (GEO/AEO), and autonomous digital growth infrastructure engineered for mission-critical business scale.
+        <a href="index.html" class="wordmark">Zyntra</a>
+        <p class="text-sm text-slate-400 leading-relaxed">
+          Zyntra builds business websites, custom web applications, technical SEO foundations, and paid search campaigns with direct, practical execution.
         </p>
-        <div class="flex items-center gap-3 pt-2">
-          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-xs text-secondary font-mono border border-secondary/20">
-            <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span> Systems Active 24/7
-          </span>
-        </div>
       </div>
 
-      <!-- Col 2: Solutions -->
       <div>
-        <h4 class="font-headline-sm text-headline-sm text-on-surface mb-4 font-semibold">Growth Solutions</h4>
-        <ul class="space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
-          <li><a class="hover:text-secondary transition-colors" href="ai-solutions.html">Autonomous AI Agents & Chatbots</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="web-development.html">High-Converting Web Development</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="app-development.html">Cloud Software & Mobile Apps</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="digital-marketing.html">Multi-Channel Digital Marketing</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="seo-services.html">Organic SEO Search Visibility</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="geo-services.html">Generative Engine Optimization (GEO)</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="aeo-services.html">Answer Engine Optimization (AEO)</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="meta-ads.html">Meta Ads (Facebook & Instagram)</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="google-ads.html">Google Ads (Search & PMax)</a></li>
-          <li><a class="hover:text-secondary transition-colors font-semibold text-secondary" href="services.html">✦ All Services Directory</a></li>
+        <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Services</h3>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><a href="web-development.html" class="hover:text-white transition-colors">Website Development</a></li>
+          <li><a href="app-development.html" class="hover:text-white transition-colors">Application Development</a></li>
+          <li><a href="seo-services.html" class="hover:text-white transition-colors">SEO Services</a></li>
+          <li><a href="geo-services.html" class="hover:text-white transition-colors">GEO Services</a></li>
+          <li><a href="aeo-services.html" class="hover:text-white transition-colors">AEO Services</a></li>
+          <li><a href="digital-marketing.html" class="hover:text-white transition-colors">Social Media Marketing</a></li>
+          <li><a href="meta-ads.html" class="hover:text-white transition-colors">Meta Ads</a></li>
+          <li><a href="google-ads.html" class="hover:text-white transition-colors">Google Ads</a></li>
+          <li><a href="ai-solutions.html" class="hover:text-white transition-colors">AI Automation</a></li>
+          <li><a href="ai-chatbots-voice.html" class="hover:text-white transition-colors">AI Chatbots &amp; Voice Agents</a></li>
         </ul>
       </div>
 
-      <!-- Col 3: Agency & Company -->
       <div>
-        <h4 class="font-headline-sm text-headline-sm text-on-surface mb-4 font-semibold">Agency</h4>
-        <ul class="space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
-          <li><a class="hover:text-secondary transition-colors" href="about.html">About Zyntara</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="services.html">Growth Methodology</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="blog.html">Case Studies & Insights</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="contact.html">Contact Us</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="contact.html#audit-section">Free Growth Audit</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="privacy.html">Privacy Framework</a></li>
-          <li><a class="hover:text-secondary transition-colors" href="terms.html">Terms of Scale</a></li>
+        <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Company</h3>
+        <ul class="space-y-2.5 text-sm text-slate-400">
+          <li><a href="about.html" class="hover:text-white transition-colors">About Zyntra</a></li>
+          <li><a href="clients.html" class="hover:text-white transition-colors">How We Partner</a></li>
+          <li><a href="insights.html" class="hover:text-white transition-colors">Insights</a></li>
+          <li><a href="services.html" class="hover:text-white transition-colors">Services Directory</a></li>
+          <li><a href="contact.html" class="hover:text-white transition-colors">Contact Us</a></li>
+          <li><a href="privacy.html" class="hover:text-white transition-colors">Privacy Policy</a></li>
+          <li><a href="terms.html" class="hover:text-white transition-colors">Terms &amp; Conditions</a></li>
         </ul>
       </div>
 
-      <!-- Col 4: Direct Access CTA -->
       <div>
-        <h4 class="font-headline-sm text-headline-sm text-on-surface mb-4 font-semibold">Direct Access</h4>
-        <p class="font-body-sm text-body-sm text-on-surface-variant mb-4 leading-relaxed">
-          Ready to deploy quantum-leap growth systems and automate your inbound pipelines?
+        <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-4">Direct Contact</h3>
+        <p class="text-sm text-slate-400 mb-4 leading-relaxed">
+          Have a website, software, or marketing scope to discuss? Send us your requirements directly by email.
         </p>
-        <div class="space-y-3">
-          <a class="inline-flex items-center gap-2 font-label-md text-label-md text-secondary hover:text-on-surface transition-colors font-semibold bg-surface-container px-4 py-2.5 rounded-xl border border-secondary/20 hover:border-secondary/50 w-full justify-center" href="contact.html#book-call">
-            <span class="material-symbols-outlined text-[18px]">calendar_today</span>
-            Schedule Protocol Call
+        <div class="space-y-2.5">
+          <a href="mailto:zyntara11@gmail.com?subject=Project%20Inquiry%20-%20Zyntra" class="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 rounded-md transition-colors">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M3 4a2 2 0 00-2 2v1.161l8.441 4.221a1.25 1.25 0 001.118 0L19 7.162V6a2 2 0 00-2-2H3z"/><path d="M19 8.839l-7.77 3.885a2.75 2.75 0 01-2.46 0L1 8.839V14a2 2 0 002 2h14a2 2 0 002-2V8.839z"/></svg>
+            <span>zyntara11@gmail.com</span>
           </a>
-          <a class="inline-flex items-center gap-2 font-label-md text-label-md text-on-surface-variant hover:text-secondary transition-colors text-xs w-full justify-center" href="https://wa.me/?text=Hello%20Zyntara%20Team%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20digital%20growth%20and%20AI%20services." target="_blank" rel="noopener noreferrer">
-            <span class="material-symbols-outlined text-[16px]">chat</span>
-            Direct WhatsApp Hotline
+          <a href="contact.html#inquiry-form" class="inline-flex items-center justify-center w-full px-4 py-2.5 text-sm font-medium text-slate-200 bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-md transition-colors">
+            Open Inquiry Form
           </a>
         </div>
       </div>
     </div>
 
-    <!-- Bottom Bar -->
-    <div class="pt-8 border-t border-outline-variant/20 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-on-surface-variant">
-      <p>© 2026 Zyntara AI Systems. Engineered for autonomous business growth.</p>
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <p>&copy; 2026 Zyntra. All rights reserved.</p>
       <div class="flex items-center gap-6">
-        <a class="hover:text-secondary transition-colors text-xs" href="privacy.html">Privacy Framework</a>
-        <a class="hover:text-secondary transition-colors text-xs" href="terms.html">Terms of Scale</a>
-        <a class="hover:text-secondary transition-colors text-xs" href="contact.html">Security Protocol</a>
+        <a href="privacy.html" class="hover:text-slate-300 transition-colors">Privacy Policy</a>
+        <a href="terms.html" class="hover:text-slate-300 transition-colors">Terms &amp; Conditions</a>
+        <a href="mailto:zyntara11@gmail.com?subject=Project%20Inquiry%20-%20Zyntra" class="hover:text-slate-300 transition-colors">zyntara11@gmail.com</a>
       </div>
     </div>
   </div>
 </footer>
-
-  <script>
-    document.querySelectorAll('.faq-toggle').forEach(button => {
-      button.addEventListener('click', () => {
-        const item = button.closest('.faq-item');
-        const content = item.querySelector('.faq-content');
-        const icon = item.querySelector('.faq-icon');
-        const isHidden = content.classList.contains('hidden');
-
-        document.querySelectorAll('.faq-item').forEach(otherItem => {
-          otherItem.querySelector('.faq-content').classList.add('hidden');
-          otherItem.querySelector('.faq-icon').classList.remove('rotate-180');
-        });
-
-        if (isHidden) {
-          content.classList.remove('hidden');
-          icon.classList.add('rotate-180');
-        }
-      });
-    });
-  </script>
-  <!-- Core Interactive Scripts -->
 <script>
-// Mobile Navigation Drawer Toggle
-document.addEventListener('DOMContentLoaded', () => {
-  const toggleBtn = document.getElementById('mobile-menu-toggle');
-  const drawer = document.getElementById('mobile-nav-drawer');
-  const menuIcon = document.getElementById('mobile-menu-icon');
-  
-  if (toggleBtn && drawer) {
-    toggleBtn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const isHidden = drawer.classList.toggle('hidden');
-      if (menuIcon) {
-        menuIcon.textContent = isHidden ? 'menu' : 'close';
-      }
-    });
-
-    // Close when clicking any link inside drawer
-    drawer.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        drawer.classList.add('hidden');
-        if (menuIcon) menuIcon.textContent = 'menu';
-      });
+document.addEventListener('DOMContentLoaded', function () {
+  var menuBtn = document.getElementById('mobile-menu-toggle');
+  var drawer = document.getElementById('mobile-nav-drawer');
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener('click', function () {
+      var hidden = drawer.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!hidden));
+      menuBtn.setAttribute('aria-label', hidden ? 'Open navigation' : 'Close navigation');
     });
   }
 
-  // Mobile Services Submenu Toggle
-  const servicesToggle = document.getElementById('mobile-services-toggle');
-  const servicesList = document.getElementById('mobile-services-list');
-  const servicesArrow = document.getElementById('mobile-services-arrow');
-  if (servicesToggle && servicesList) {
-    servicesToggle.addEventListener('click', () => {
-      servicesList.classList.toggle('hidden');
-      if (servicesArrow) {
-        servicesArrow.classList.toggle('rotate-180');
-      }
+  var srvToggle = document.getElementById('mobile-services-toggle');
+  var srvList = document.getElementById('mobile-services-list');
+  if (srvToggle && srvList) {
+    srvToggle.addEventListener('click', function () {
+      var hidden = srvList.classList.toggle('hidden');
+      srvToggle.setAttribute('aria-expanded', String(!hidden));
     });
   }
 
-  // FAQ Accordion Handlers
-  document.querySelectorAll('.faq-toggle, [data-faq-toggle]').forEach(button => {
-    button.addEventListener('click', (e) => {
-      e.preventDefault();
-      const item = button.closest('.faq-item') || button.parentElement;
-      const content = item.querySelector('.faq-content') || item.querySelector('[data-faq-content]') || item.nextElementSibling;
-      const icon = item.querySelector('.faq-icon') || item.querySelector('.material-symbols-outlined');
-      if (!content) return;
-      
-      const isCurrentlyHidden = content.classList.contains('hidden');
-
-      // Close all siblings
-      const parentContainer = item.closest('.faq-container') || item.parentElement;
-      if (parentContainer) {
-        parentContainer.querySelectorAll('.faq-content, [data-faq-content]').forEach(c => c.classList.add('hidden'));
-        parentContainer.querySelectorAll('.faq-icon').forEach(ic => ic.classList.remove('rotate-180'));
-      }
-
-      // Open selected
-      if (isCurrentlyHidden) {
-        content.classList.remove('hidden');
-        if (icon) icon.classList.add('rotate-180');
-      }
+  document.querySelectorAll('[data-faq-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panelId = btn.getAttribute('aria-controls');
+      var panel = document.getElementById(panelId);
+      if (!panel) return;
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      panel.classList.toggle('hidden', expanded);
     });
   });
 
-  // Interactive Form Submissions (Audit and Contact Forms)
-  document.querySelectorAll('form').forEach(form => {
-    form.addEventListener('submit', (e) => {
+  document.querySelectorAll('form[data-email-form]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
-      const submitBtn = form.querySelector('button[type="submit"], input[type="submit"]');
-      const originalText = submitBtn ? submitBtn.innerHTML : 'Submit';
+      var formData = new FormData(form);
+      var name = (formData.get('name') || '').toString().trim();
+      var company = (formData.get('company') || '').toString().trim();
+      var email = (formData.get('email') || '').toString().trim();
+      var phone = (formData.get('phone') || '').toString().trim();
+      var service = (formData.get('service') || '').toString().trim();
+      var details = (formData.get('details') || '').toString().trim();
 
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = `
-          <span class="inline-flex items-center gap-2">
-            <svg class="animate-spin h-4 w-4 text-current" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
-            </svg>
-            Transmitting Protocol...
-          </span>
-        `;
+      var subject = 'Zyntra Inquiry' + (service ? ': ' + service : '') + (company ? ' (' + company + ')' : '');
+      var bodyLines = [
+        'Name: ' + name,
+        'Company: ' + (company || 'Not provided'),
+        'Reply Email: ' + email,
+        'Phone: ' + (phone || 'Not provided'),
+        'Service Needed: ' + (service || 'General Inquiry'),
+        '',
+        'Project Details:',
+        details
+      ];
+      var bodyText = bodyLines.join('\n');
+      var mailtoHref = 'mailto:zyntara11@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
+
+      var outBox = form.parentElement.querySelector('[data-form-output]');
+      if (outBox) {
+        var mailLink = outBox.querySelector('[data-mailto-link]');
+        var copyBtn = outBox.querySelector('[data-copy-btn]');
+        var preview = outBox.querySelector('[data-preview-text]');
+        if (mailLink) mailLink.href = mailtoHref;
+        if (preview) preview.textContent = bodyText;
+        if (copyBtn) {
+          copyBtn.onclick = function () {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText('To: zyntara11@gmail.com\nSubject: ' + subject + '\n\n' + bodyText).then(function () {
+                copyBtn.textContent = 'Copied to Clipboard';
+                setTimeout(function () { copyBtn.textContent = 'Copy Inquiry Text'; }, 2500);
+              });
+            }
+          };
+        }
+        outBox.classList.remove('hidden');
       }
 
-      setTimeout(() => {
-        // Success Notification Banner
-        const toast = document.createElement('div');
-        toast.className = 'fixed top-24 right-6 z-50 bg-surface-container-high border border-secondary text-on-surface p-4 rounded-2xl shadow-[0_8px_32px_rgba(93,230,255,0.4)] flex items-center gap-3 transition-all duration-300 transform translate-y-0';
-        toast.innerHTML = `
-          <div class="w-8 h-8 rounded-full bg-secondary/20 flex items-center justify-center text-secondary shrink-0">
-            <span class="material-symbols-outlined text-[20px]">check_circle</span>
-          </div>
-          <div>
-            <div class="font-headline-sm text-sm font-bold text-on-surface">Growth Inquiry Confirmed</div>
-            <div class="font-body-sm text-xs text-on-surface-variant">A Senior AI Strategist will analyze your metrics and contact you within 24 hours.</div>
-          </div>
-        `;
-        document.body.appendChild(toast);
-
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = originalText;
-        }
-        form.reset();
-
-        setTimeout(() => {
-          toast.style.opacity = '0';
-          toast.style.transform = 'translateY(-10px)';
-          setTimeout(() => toast.remove(), 400);
-        }, 5000);
-      }, 900);
+      window.location.href = mailtoHref;
     });
   });
 });
