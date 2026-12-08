@@ -9,7 +9,7 @@ PUBLIC = ROOT / "public"
 ASSETS = ROOT / "assets"
 PUBLIC.mkdir(exist_ok=True)
 
-hero = """<!-- ZYNTARA PREMIUM HERO -->
+HERO = """<!-- ZYNTARA PREMIUM HERO -->
 <section class="zy-hero"><div class="zy-container zy-hero-grid">
 <div><span class="zy-eyebrow">DIGITAL GROWTH · AI · CREATIVE MEDIA</span>
 <h1 class="zy-display">Make your next move<br>your best one.</h1>
@@ -17,7 +17,7 @@ hero = """<!-- ZYNTARA PREMIUM HERO -->
 <div class="zy-hero-actions"><a class="zy-button" href="contact.html">Start a project ↗</a><a class="zy-button zy-button-secondary" href="work.html">Explore our work</a></div></div>
 <img class="zy-hero-art" src="assets/images/hero-sculpture.svg" alt="Abstract sculptural form representing design and technology"></div></section>"""
 
-media = """<section class="zy-section zy-section-white"><div class="zy-container">
+MEDIA = """<section class="zy-section zy-section-white"><div class="zy-container">
 <div class="zy-section-head"><span class="zy-eyebrow">CREATIVE MEDIA STUDIO</span><h2 class="zy-heading">Stories worth staying for.</h2>
 <p class="zy-copy">From the first cut to the final campaign, we make video content with a clear point of view—and help it find the right audience.</p></div>
 <div class="zy-grid-2">
@@ -25,7 +25,7 @@ media = """<section class="zy-section zy-section-white"><div class="zy-container
 <article class="zy-feature"><img src="assets/images/growth-system.svg" alt="Video distribution and growth illustration"><div class="zy-feature-body"><span class="zy-eyebrow">02 / VIDEO PROMOTION</span><h3>Take good content further.</h3><p>Video marketing, YouTube strategy and social campaigns designed around the audience you want to reach.</p><a href="video-promotion.html">Explore video promotion ↗</a></div></article>
 </div></div></section>"""
 
-capabilities = """<section class="zy-section"><div class="zy-container"><div class="zy-section-head">
+CAPABILITIES = """<section class="zy-section"><div class="zy-container"><div class="zy-section-head">
 <span class="zy-eyebrow">SELECTED CAPABILITIES</span><h2 class="zy-heading">Different disciplines. One thoughtful approach.</h2>
 <p class="zy-copy">A clear view of the work we bring together—without invented client stories or unverified performance claims.</p></div>
 <div class="zy-grid-3">
@@ -35,37 +35,54 @@ capabilities = """<section class="zy-section"><div class="zy-container"><div cla
 </div><div style="margin-top:30px"><a class="zy-button zy-button-secondary" href="work.html">Explore capabilities ↗</a></div></div></section>"""
 
 def transform_html(path: Path, html: str) -> str:
-    if 'assets/css/apple.css' not in html:
-        html = html.replace('</head>', '<link rel="stylesheet" href="assets/css/apple.css">\\n</head>')
-    if 'assets/js/apple.js' not in html:
-        html = html.replace('</body>', '<script src="assets/js/apple.js" defer></script>\\n</body>')
-    # The current enquiry forms only showed client-side success states. Remove those misleading inline handlers.
-    html = re.sub(r'\\s+onsubmit="[^"]*"', '', html, flags=re.I)
-    # Add Work to the desktop and mobile nav where the About link exists.
-    html = re.sub(r'(<a[^>]*href="about\\.html"[^>]*>About Us</a>)',
-                  r'<a href="work.html">Work</a>\\n\\1', html)
-    # Add new creative services to footer navigation.
-    html = html.replace('<a class="hover:text-secondary transition-colors" href="privacy.html">',
-        '<a href="work.html">Selected Work</a><a href="video-editing.html">Video Editing</a><a href="video-promotion.html">Video Promotion</a><a class="hover:text-secondary transition-colors" href="privacy.html">')
-    if path.name == 'index.html':
-        start = html.find('<!-- 1. HERO SECTION')
-        end = html.find('<!-- 2. COMPREHENSIVE SERVICES GRID', start)
+    nl = chr(10)
+    if "assets/css/apple.css" not in html:
+        html = html.replace("</head>", '<link rel="stylesheet" href="assets/css/apple.css">' + nl + "</head>")
+    if "assets/js/apple.js" not in html:
+        html = html.replace("</body>", '<script src="assets/js/apple.js" defer></script>' + nl + "</body>")
+
+    # These legacy forms displayed success states without transmitting data.
+    # Remove inline handlers; apple.js now gives an honest "not connected" state.
+    html = re.sub(r'\s+onsubmit="[^"]*"', "", html, flags=re.I)
+
+    # Add Work to desktop and mobile navigation where About Us appears.
+    html = re.sub(
+        r'(<a\b[^>]*href="about\.html"[^>]*>About Us</a>)',
+        lambda match: '<a href="work.html">Work</a>' + nl + match.group(1),
+        html
+    )
+
+    # Add links to new creative pages in the existing footer.
+    html = html.replace(
+        '<a class="hover:text-secondary transition-colors" href="privacy.html">',
+        '<a href="work.html">Selected Work</a><a href="video-editing.html">Video Editing</a><a href="video-promotion.html">Video Promotion</a><a class="hover:text-secondary transition-colors" href="privacy.html">'
+    )
+
+    if path.name == "index.html":
+        start = html.find("<!-- 1. HERO SECTION")
+        end = html.find("<!-- 2. COMPREHENSIVE SERVICES GRID", start)
         if start >= 0 and end > start:
-            html = html[:start] + hero + '\\n' + html[end:]
-        if 'CREATIVE MEDIA STUDIO' not in html:
-            at = html.find('<!-- 4. WHY ZYNTARA')
+            html = html[:start] + HERO + nl + html[end:]
+
+        if "CREATIVE MEDIA STUDIO" not in html:
+            at = html.find("<!-- 4. WHY ZYNTARA")
             if at >= 0:
-                html = html[:at] + media + '\\n' + html[at:]
-        start = html.find('<!-- 6. RESULTS THAT SPEAK')
-        end = html.find('<!-- 8. HIGH-CONVERTING AUDIT LEAD CAPTURE FORM', start)
+                html = html[:at] + MEDIA + nl + html[at:]
+
+        start = html.find("<!-- 6. RESULTS THAT SPEAK")
+        end = html.find("<!-- 8. HIGH-CONVERTING AUDIT LEAD CAPTURE FORM", start)
         if start >= 0 and end > start:
-            html = html[:start] + capabilities + '\\n' + html[end:]
+            html = html[:start] + CAPABILITIES + nl + html[end:]
+
     return html
 
 # Copy source pages and assets into the publish directory; transform copies only.
-for source in ROOT.glob('*.html'):
+for source in ROOT.glob("*.html"):
     target = PUBLIC / source.name
-    target.write_text(transform_html(source, source.read_text(encoding='utf-8')), encoding='utf-8')
+    html = source.read_text(encoding="utf-8")
+    target.write_text(transform_html(source, html), encoding="utf-8")
+
 if ASSETS.exists():
-    shutil.copytree(ASSETS, PUBLIC / 'assets', dirs_exist_ok=True)
+    shutil.copytree(ASSETS, PUBLIC / "assets", dirs_exist_ok=True)
+
 print(f"Prepared {len(list(PUBLIC.glob('*.html')))} HTML pages in {PUBLIC}")
