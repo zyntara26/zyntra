@@ -42,17 +42,13 @@ def transform_html(path: Path, html: str) -> str:
         html = html.replace("</body>", '<script src="assets/js/apple.js" defer></script>' + nl + "</body>")
 
     # These legacy forms displayed success states without transmitting data.
-    # Remove inline handlers; apple.js now gives an honest "not connected" state.
     html = re.sub(r'\s+onsubmit="[^"]*"', "", html, flags=re.I)
 
-    # Add Work to desktop and mobile navigation where About Us appears.
     html = re.sub(
         r'(<a\b[^>]*href="about\.html"[^>]*>About Us</a>)',
         lambda match: '<a href="work.html">Work</a>' + nl + match.group(1),
         html
     )
-
-    # Add links to new creative pages in the existing footer.
     html = html.replace(
         '<a class="hover:text-secondary transition-colors" href="privacy.html">',
         '<a href="work.html">Selected Work</a><a href="video-editing.html">Video Editing</a><a href="video-promotion.html">Video Promotion</a><a class="hover:text-secondary transition-colors" href="privacy.html">'
@@ -63,20 +59,19 @@ def transform_html(path: Path, html: str) -> str:
         end = html.find("<!-- 2. COMPREHENSIVE SERVICES GRID", start)
         if start >= 0 and end > start:
             html = html[:start] + HERO + nl + html[end:]
-
         if "CREATIVE MEDIA STUDIO" not in html:
             at = html.find("<!-- 4. WHY ZYNTARA")
             if at >= 0:
                 html = html[:at] + MEDIA + nl + html[at:]
 
+    if path.name in ("index.html", "services.html"):
         start = html.find("<!-- 6. RESULTS THAT SPEAK")
-        end = html.find("<!-- 8. HIGH-CONVERTING AUDIT LEAD CAPTURE FORM", start)
+        end = html.find("<!-- 8.", start)
         if start >= 0 and end > start:
             html = html[:start] + CAPABILITIES + nl + html[end:]
 
     return html
 
-# Copy source pages and assets into the publish directory; transform copies only.
 for source in ROOT.glob("*.html"):
     target = PUBLIC / source.name
     html = source.read_text(encoding="utf-8")
