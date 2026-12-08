@@ -49,10 +49,9 @@ def transform_html(path: Path, html: str) -> str:
         lambda match: '<a href="work.html">Work</a>' + nl + match.group(1),
         html
     )
-    html = html.replace(
-        '<a class="hover:text-secondary transition-colors" href="privacy.html">',
-        '<a href="work.html">Selected Work</a><a href="video-editing.html">Video Editing</a><a href="video-promotion.html">Video Promotion</a><a class="hover:text-secondary transition-colors" href="privacy.html">'
-    )
+    footer_links = '<a href="work.html">Selected Work</a><a href="video-editing.html">Video Editing</a><a href="video-promotion.html">Video Promotion</a>'
+    if 'href="privacy.html"' in html and 'href="video-editing.html"' not in html:
+        html = re.sub(r'(<a\\b[^>]*href="privacy\\.html"[^>]*>)', footer_links + r'\\1', html, count=1)
 
     if path.name == "index.html":
         start = html.find("<!-- 1. HERO SECTION")
