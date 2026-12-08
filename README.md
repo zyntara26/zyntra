@@ -1,113 +1,82 @@
-# Zyntara — AI-Powered Digital Growth & Autonomous Automation Agency
+# Zyntara — Digital Growth, AI & Creative Media
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Theme: Cosmic Kinetic Glass](https://img.shields.io/badge/Design_System-Cosmic_Kinetic_Glass-8b5cf6.svg)](docs/DESIGN.md)
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/zyntara26/zyntra)
+Zyntara brings digital experiences, growth strategy, AI automation and creative media together.
 
-Zyntara is an enterprise-grade digital growth agency website engineered for high conversion rates, autonomous AI agent pipelines, algorithmic search visibility (SEO, GEO, and AEO), and performance marketing.
+## Website pages
 
----
+| Page | Purpose |
+| --- | --- |
+| [Home](index.html) | Brand introduction and service overview |
+| [Services](services.html) | Service directory |
+| [Work](work.html) | Capability and portfolio preview |
+| [Video Editing](video-editing.html) | YouTube, short-form, cinematic and brand editing |
+| [Video Promotion](video-promotion.html) | Video distribution and campaign strategy |
+| [About](about.html) | Company information |
+| [Contact](contact.html) | Project enquiries |
+| [AI Solutions](ai-solutions.html) | Chatbots, voice agents and automation |
+| [Website Development](web-development.html) | Website and web experience services |
+| [Application Development](app-development.html) | Application development |
+| [Digital Marketing](digital-marketing.html) | Digital growth services |
+| [SEO](seo-services.html) | Search optimization |
+| [GEO](geo-services.html) | Generative engine optimization |
+| [AEO](aeo-services.html) | Answer engine optimization |
+| [Meta Ads](meta-ads.html) | Meta advertising |
+| [Google Ads](google-ads.html) | Google advertising |
+| [Blog](blog.html) | Insights |
+| [Privacy](privacy.html) | Privacy information |
+| [Terms](terms.html) | Terms |
+| [404](404.html) | Not found page |
 
-## 🌟 Live Preview & Pages
+## Technology
 
-This website is a complete multi-page architecture with deep interlinking, interactive forms, responsive navigation drawer, and modern dark-mode aesthetic:
+- Static multi-page HTML
+- Tailwind CSS CDN for existing page utility classes
+- Vanilla JavaScript
+- Shared Apple-inspired visual layer in `assets/css/apple.css`
+- Progressive enhancement and reduced-motion support in `assets/js/apple.js`
+- Original SVG brand and section graphics under `assets/images/`
 
-| Page | File | Description |
-| :--- | :--- | :--- |
-| **Home / Landing Page** | [`index.html`](index.html) | Main conversion engine, interactive metrics HUD, micro AI agent simulator, 8-card bento services grid, growth audit form, client testimonials, and FAQ accordion. |
-| **About Us** | [`about.html`](about.html) | Agency origin, engineering ethos, multidisciplinary leadership, and core operating principles. |
-| **Services Directory Hub** | [`services.html`](services.html) | Full services directory, four-phase methodical process, asymmetric editorial grid, and growth metrics. |
-| **Complete AI Solutions** | [`ai-solutions.html`](ai-solutions.html) | Autonomous 24/7 AI chatbots, conversational voice agents, lead qualification pipelines, and CRM automated integrations. |
-| **Website Development** | [`web-development.html`](web-development.html) | Conversion-focused websites, blazing speed benchmarks, modern tech stacks, and CRO principles. |
-| **Application Development** | [`app-development.html`](app-development.html) | Cloud software, custom internal portals, SaaS web apps, and enterprise mobile software architectures. |
-| **Digital Marketing** | [`digital-marketing.html`](digital-marketing.html) | Multi-channel algorithmic growth funnels, audience segmentation, creative testing, and compounding CAC reduction. |
-| **Organic SEO Visibility** | [`seo-services.html`](seo-services.html) | High-intent search ranking, programmatic content structuring, Core Web Vitals optimization, and backlink authority. |
-| **Generative Engine Optimization (GEO)** | [`geo-services.html`](geo-services.html) | AI search engine optimization (ChatGPT, Perplexity, Claude, Gemini) ensuring your brand is cited and recommended. |
-| **Answer Engine Optimization (AEO)** | [`aeo-services.html`](aeo-services.html) | Voice search queries, Google AI Overviews, and zero-click featured answer boxes optimization. |
-| **Meta Ads (Facebook & IG)** | [`meta-ads.html`](meta-ads.html) | High-ROAS Facebook and Instagram acquisition campaigns, creative fatigue management, and full-funnel retargeting. |
-| **Google Ads Management** | [`google-ads.html`](google-ads.html) | High-intent Search, Performance Max, and YouTube campaigns engineered for maximum return on ad spend. |
-| **Insights & Blog** | [`blog.html`](blog.html) | Deep-dive tactical articles, engineering benchmarks, and growth playbooks. |
-| **Contact & Growth Audit** | [`contact.html`](contact.html) | Direct protocol call booking, growth audit inquiry form, interactive validation, and office contacts. |
-| **Privacy Framework** | [`privacy.html`](privacy.html) | Enterprise data governance, encryption standards, and proprietary client model isolation. |
-| **Terms of Scale** | [`terms.html`](terms.html) | Transparent enterprise service terms, milestones, and intellectual property agreements. |
+## Render deployment
 
----
+This repository is configured as a Render Static Site through `render.yaml`.
 
-## 🎨 Design System: Cosmic Kinetic Glass
+- **Runtime:** Static
+- **Build command:** `python3 prepare_site.py`
+- **Publish directory:** `public`
+- **Auto deploy:** Commit to the service's linked branch
 
-Engineered with the **Cosmic Kinetic Glass** design language:
-- **Palette**: Deep cosmic surfaces (`#0f131e`, `#171b27`, `#1b1f2b`), vibrant electric cyan accents (`#5de6ff`), and royal violet glows (`#6d28d9`, `#d3bbff`).
-- **Typography**: Space Grotesk for display heroes and technical labels; Plus Jakarta Sans for body prose.
-- **Glassmorphism**: Backdrop blur filters (`backdrop-blur-xl`, `backdrop-blur-2xl`) layered over atmospheric radiant glows.
-- **Micro-Interactions**: Ambient glowing badges, interactive FAQ accordions, mobile drawer navigation, live inquiry transmission simulators.
+The build script copies the root HTML pages and assets into `public/`, applies the shared visual layer to the generated copies, and leaves the root source HTML files unchanged.
 
----
+### Render service settings
 
-## 🛠️ Tech Stack
+If the existing Render service is not managed by this Blueprint, open its Dashboard → **Settings** and ensure:
 
-- **HTML5 & Modern Semantic Web Standards**
-- **Tailwind CSS (JIT via CDN Engine)** with custom extended tokens
-- **Google Fonts**: Space Grotesk & Plus Jakarta Sans
-- **Google Material Symbols Outlined**
-- **Vanilla JavaScript**: Lightweight, zero-dependency interactivity for menus, dropdowns, accordions, and asynchronous form state transitions.
+- **Branch:** `main` (or the branch you intentionally use for production)
+- **Build Command:** `python3 prepare_site.py`
+- **Publish Directory:** `public`
+- **Auto-Deploy:** On Commit
 
----
+After changing these settings, trigger **Manual Deploy → Deploy latest commit** once.
 
-## 🚀 Deployment Options
+## Local build check
 
-### Render (Static Site - Free & Automatic)
-1. Push your code to your GitHub repo ([`https://github.com/zyntara26/zyntra.git`](https://github.com/zyntara26/zyntra.git)).
-2. Log into [Render Dashboard](https://dashboard.render.com).
-3. Click **New +** > **Static Site**.
-4. Select `zyntara26/zyntra` repository.
-5. Configuration (pre-filled via `render.yaml`):
-   - **Name:** `zyntara`
-   - **Branch:** `main`
-   - **Build Command:** *(leave blank)*
-   - **Publish Directory:** `public`
-6. Click **Create Static Site**. Render will deploy your site on a free `*.onrender.com` domain with automatic SSL and global CDN!
+Requires Python 3. Run:
 
-### GitHub Pages
-1. In your GitHub repository, navigate to **Settings > Pages**.
-2. Under **Build and deployment > Branch**, select `main` branch and `/ (root)` folder.
-3. Click **Save**. Within 1–2 minutes, your website will be live at `https://<username>.github.io/<repo>/`.
-
-### Vercel / Netlify / Cloudflare Pages
-- Connect your GitHub repository to Vercel, Netlify, or Cloudflare Pages.
-- Framework Preset: **Other** / **Static Site**.
-- Build Command: *(leave empty)*
-- Output Directory: *(leave empty or `.`)`
-
----
-
-## 📂 Repository Structure
-
-```
-zyntara/
-├── index.html               # Main Landing Page
-├── about.html               # About Us
-├── services.html            # Services Hub
-├── ai-solutions.html        # AI Solutions & Autonomous Agents
-├── web-development.html     # High-Converting Web Development
-├── app-development.html     # Application & Cloud Software
-├── digital-marketing.html   # Algorithmic Digital Marketing
-├── seo-services.html        # Organic Search Engine Optimization
-├── geo-services.html        # Generative Engine Optimization
-├── aeo-services.html        # Answer Engine Optimization
-├── meta-ads.html            # Meta Ads Management
-├── google-ads.html          # Google Ads Management
-├── blog.html                # Insights & Case Studies
-├── contact.html             # Contact & Audit Booking
-├── privacy.html             # Privacy Policy
-├── terms.html               # Terms of Scale
-├── 404.html                 # Custom 404 Page
-├── build_site.py            # Site Builder & Synchronizer
-├── assets/
-│   ├── css/custom.css       # Custom Glass & Glow Accents
-│   └── screenshots/         # High-Resolution Page Previews
-└── README.md                # Project Documentation
+```bash
+python3 -m py_compile prepare_site.py
+python3 prepare_site.py
 ```
 
----
+The generated static site will be in `public/`.
 
-© 2026 Zyntara AI Systems. All rights reserved.
+## Forms
+
+The legacy enquiry forms do not currently have a configured server-side submission endpoint. The site deliberately does not show a successful submission state for those forms. Connect a real form endpoint before accepting enquiries online; meanwhile, use the published direct contact options.
+
+## Deployment workflow
+
+1. Make changes on a feature branch.
+2. Open and review a pull request against `main`.
+3. Wait for the static build check to pass.
+4. Merge only after reviewing the preview.
+5. Render deploys the linked production branch when auto-deploy is enabled.

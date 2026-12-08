@@ -2,7 +2,8 @@ services:
   - type: web
     name: zyntara
     runtime: static
-    buildCommand: ""
+    buildCommand: "python3 prepare_site.py"
+    autoDeployTrigger: commit
     staticPublishPath: public
     pullRequestPreviewsEnabled: true
     headers:
