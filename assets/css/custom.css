@@ -136,3 +136,8 @@ body.site-page footer.site-footer .wordmark { color: #fff !important; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Zyntra brand emblem — supplied metallic blue/silver mark */
+.wordmark{display:inline-flex;align-items:center;gap:10px}
+.wordmark::before{content:"";display:block;flex:0 0 34px;width:34px;height:34px;border-radius:8px;background:#080808 url("../images/zyntra-logo.webp") center/cover no-repeat}
+@media(max-width:520px){.wordmark::before{width:32px;height:32px;flex-basis:32px}}
