@@ -103,3 +103,48 @@ body main section:not(.zy-band) [class*="border-slate-"]{border-color:var(--zy-l
 
 /* Keep the wordmark visible where the original responsive header hid its text label. */
 body header a[href="index.html"] span[class*="hidden"]{display:inline-block!important}
+
+
+/* Portfolio-inspired systems, architecture and analytics modules */
+.zy-system-section{padding:clamp(68px,9vw,112px) 0;background:#f5f5f7!important;color:#1d1d1f}
+.zy-system-intro{max-width:790px;margin:0 0 38px}
+.zy-system-intro .zy-heading{margin:16px 0}
+.zy-system-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:18px;align-items:stretch}
+.zy-system-panel,.zy-pipeline-panel{background:#fff;border:1px solid rgba(29,29,31,.12);border-radius:22px;padding:clamp(20px,3vw,30px);min-width:0}
+.zy-panel-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#77777d;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.zy-panel-topline span:last-child{white-space:nowrap}
+.zy-architecture-flow{display:flex;align-items:stretch;gap:9px;margin:34px 0 24px}
+.zy-architecture-node{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:8px;padding:16px 12px;border:1px solid #e5e5e8;border-radius:14px;background:#fafafa}
+.zy-architecture-node.zy-node-primary{background:#eef4ff;border-color:#c9dcff}
+.zy-node-index{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#ededf0;color:#555;font-size:11px;font-weight:700}
+.zy-node-primary .zy-node-index{background:#06c;color:white}
+.zy-architecture-node strong{font-size:14px;letter-spacing:-.02em}
+.zy-architecture-node small{font-size:10px;line-height:1.45;color:#77777d}
+.zy-flow-connector{display:grid;place-items:center;color:#9a9aa0;font-size:18px;flex:0 0 10px}
+.zy-panel-note{margin:0;color:#77777d;font-size:11px;line-height:1.55}
+.zy-chart-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:27px 0 8px}
+.zy-chart-heading strong{font-size:17px;letter-spacing:-.03em}
+.zy-chart-heading span{font-size:10px;color:#85858b}
+.zy-chart{display:block;width:100%;height:auto;overflow:visible}
+.zy-chart-grid{fill:none;stroke:#e9e9ec;stroke-width:1}
+.zy-chart-line{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:zy-chart-draw 2.2s .2s ease forwards}
+.zy-line-one{stroke:#06c}
+.zy-line-two{stroke:#7c8ca8;stroke-width:2.5;animation-delay:.4s}
+.zy-line-three{stroke:#c0a16b;stroke-width:2.5;animation-delay:.6s}
+@keyframes zy-chart-draw{to{stroke-dashoffset:0}}
+.zy-chart-legend{display:flex;flex-wrap:wrap;gap:14px;margin:5px 0 16px}
+.zy-chart-legend span{display:flex;align-items:center;gap:6px;color:#66666d;font-size:10px}
+.zy-chart-legend i{display:inline-block;width:7px;height:7px;border-radius:50%}
+.zy-legend-one{background:#06c}.zy-legend-two{background:#7c8ca8}.zy-legend-three{background:#c0a16b}
+.zy-pipeline-panel{margin-top:18px}
+.zy-pipeline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin-top:28px}
+.zy-pipeline-step{position:relative;display:flex;flex-direction:column;gap:7px;padding:0 14px;min-width:0}
+.zy-pipeline-step:first-child{padding-left:0}
+.zy-pipeline-step:last-child{padding-right:0}
+.zy-pipeline-step:not(:last-child):after{content:"";position:absolute;top:13px;left:43px;right:-2px;height:1px;background:#d9d9de;z-index:0}
+.zy-pipeline-step>span{position:relative;z-index:1;display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#f0f4fb;border:1px solid #d5e2f5;color:#06c;font-size:10px;font-weight:700}
+.zy-pipeline-step strong{font-size:13px;letter-spacing:-.02em}
+.zy-pipeline-step small{font-size:10px;color:#77777d;line-height:1.4}
+@media(max-width:900px){.zy-system-grid{grid-template-columns:1fr}.zy-architecture-flow{gap:7px}.zy-architecture-node{padding:14px 9px}}
+@media(max-width:620px){.zy-system-section{padding:64px 0}.zy-system-panel,.zy-pipeline-panel{border-radius:17px;padding:18px}.zy-panel-topline{font-size:9px;letter-spacing:.08em}.zy-architecture-flow{display:grid;grid-template-columns:1fr 1fr;gap:9px}.zy-flow-connector{display:none}.zy-architecture-node{min-height:105px}.zy-pipeline{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 8px}.zy-pipeline-step{padding:0 8px!important}.zy-pipeline-step:after{display:none}.zy-pipeline-step strong{font-size:12px}.zy-pipeline-step small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.zy-chart-line{animation:none;stroke-dashoffset:0}}
