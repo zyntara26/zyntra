@@ -114,3 +114,105 @@ contact_archive = b"".join(
 )
 contact_html = gzip.decompress(contact_archive).decode("utf-8")
 (PUBLIC / "contact.html").write_text(contact_html, encoding="utf-8")
+
+
+# Add a consistent portfolio-style systems layer to every public page.
+# The visual chart is an illustrative measurement model, never a claim about
+# Zyntra's own traffic, conversion rates, or client performance.
+SYSTEM_COPY = {
+    "index.html": (
+        "A connected system for meaningful digital growth",
+        "Web experiences, discoverability, campaigns and automation work best when they share one clear operating model."
+    ),
+    "services.html": (
+        "Capabilities that work better together",
+        "Bring engineering, search, acquisition and automation into one connected delivery plan."
+    ),
+    "work.html": (
+        "How capabilities become working systems",
+        "A clear path connects the brief, the build, the launch and the learning that follows."
+    ),
+    "about.html": (
+        "A delivery model built around clarity",
+        "Every engagement moves through visible decisions, practical execution and transparent measurement."
+    ),
+    "contact.html": (
+        "A clear first step. A considered next move.",
+        "Once you share the brief, we clarify the goal, define the scope and map a practical way forward."
+    ),
+    "video-editing.html": (
+        "Creative production, connected to the bigger picture",
+        "Story, edit, delivery and review stay connected from the first brief to the final asset."
+    ),
+    "video-promotion.html": (
+        "Distribution is a system, not a single post",
+        "Creative, audience, channel and measurement work together to guide each campaign iteration."
+    ),
+}
+
+SYSTEM_SECTION = """
+<section class="zy-system-section" data-zy-system-section aria-labelledby="zy-system-title">
+  <div class="zy-container">
+    <div class="zy-system-intro">
+      <span class="zy-eyebrow">THE ZYNTRA SYSTEM</span>
+      <h2 class="zy-heading" id="zy-system-title">__TITLE__</h2>
+      <p class="zy-copy">__DESCRIPTION__</p>
+    </div>
+    <div class="zy-system-grid">
+      <article class="zy-system-panel zy-architecture">
+        <div class="zy-panel-topline"><span>01 / CONNECTED ARCHITECTURE</span><span>OPERATING MODEL</span></div>
+        <div class="zy-architecture-flow" role="img" aria-label="A connected system linking audience touchpoints, digital experiences, automation and measurement">
+          <div class="zy-architecture-node"><span class="zy-node-index">A</span><strong>Audience</strong><small>Search · Social · Direct</small></div>
+          <div class="zy-flow-connector" aria-hidden="true">→</div>
+          <div class="zy-architecture-node zy-node-primary"><span class="zy-node-index">B</span><strong>Experience</strong><small>Websites · Apps · Content</small></div>
+          <div class="zy-flow-connector" aria-hidden="true">→</div>
+          <div class="zy-architecture-node"><span class="zy-node-index">C</span><strong>Systems</strong><small>AI · APIs · Automation</small></div>
+          <div class="zy-flow-connector" aria-hidden="true">→</div>
+          <div class="zy-architecture-node"><span class="zy-node-index">D</span><strong>Learning</strong><small>Analytics · Insights · Iteration</small></div>
+        </div>
+        <p class="zy-panel-note">A conceptual architecture. The right components are selected for each project.</p>
+      </article>
+      <article class="zy-system-panel zy-analytics">
+        <div class="zy-panel-topline"><span>02 / MEASUREMENT MODEL</span><span>ILLUSTRATIVE</span></div>
+        <div class="zy-chart-heading"><strong>Signals over time</strong><span>Conceptual view</span></div>
+        <svg class="zy-chart" viewBox="0 0 640 220" role="img" aria-label="Illustrative chart showing how visibility, engagement and qualified actions can be measured over time">
+          <g class="zy-chart-grid"><path d="M42 22H620M42 66H620M42 110H620M42 154H620M42 198H620"/><path d="M42 22V198M186 22V198M330 22V198M474 22V198M620 22V198"/></g>
+          <path class="zy-chart-line zy-line-one" d="M42 162 C92 155 110 132 160 140 S236 112 282 119 S354 86 400 98 S492 60 540 73 S590 42 620 48"/>
+          <path class="zy-chart-line zy-line-two" d="M42 177 C95 169 116 176 160 159 S236 151 282 144 S354 128 400 136 S492 104 540 112 S590 89 620 93"/>
+          <path class="zy-chart-line zy-line-three" d="M42 190 C96 184 115 188 160 181 S236 174 282 168 S354 159 400 164 S492 145 540 150 S590 130 620 134"/>
+        </svg>
+        <div class="zy-chart-legend"><span><i class="zy-legend-one"></i>Visibility</span><span><i class="zy-legend-two"></i>Engagement</span><span><i class="zy-legend-three"></i>Qualified actions</span></div>
+        <p class="zy-panel-note">Illustrative only — reporting uses real connected analytics and agreed project goals.</p>
+      </article>
+    </div>
+    <div class="zy-pipeline-panel">
+      <div class="zy-panel-topline"><span>03 / DELIVERY PIPELINE</span><span>FROM BRIEF TO IMPROVEMENT</span></div>
+      <div class="zy-pipeline">
+        <div class="zy-pipeline-step"><span>01</span><strong>Discover</strong><small>Goals &amp; context</small></div>
+        <div class="zy-pipeline-step"><span>02</span><strong>Architect</strong><small>Scope &amp; system</small></div>
+        <div class="zy-pipeline-step"><span>03</span><strong>Create</strong><small>Design &amp; build</small></div>
+        <div class="zy-pipeline-step"><span>04</span><strong>Connect</strong><small>Tools &amp; data</small></div>
+        <div class="zy-pipeline-step"><span>05</span><strong>Validate</strong><small>QA &amp; launch</small></div>
+        <div class="zy-pipeline-step"><span>06</span><strong>Improve</strong><small>Learn &amp; refine</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+"""
+
+for page in PUBLIC.glob("*.html"):
+    if page.name in {"privacy.html", "terms.html"}:
+        continue
+    html = page.read_text(encoding="utf-8")
+    if "data-zy-system-section" in html or "</main>" not in html:
+        continue
+    title, description = SYSTEM_COPY.get(
+        page.name,
+        ("A clear path from idea to impact",
+         "A thoughtful process connects the right strategy, delivery and measurement for each engagement.")
+    )
+    section = SYSTEM_SECTION.replace("__TITLE__", title).replace("__DESCRIPTION__", description)
+    head, tail = html.rsplit("</main>", 1)
+    page.write_text(head + section + "</main>" + tail, encoding="utf-8")
+
+print("Applied connected architecture, illustrative analytics and delivery pipelines across public pages")
